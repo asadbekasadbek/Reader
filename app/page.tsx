@@ -15,7 +15,7 @@ export default function Home(){
   async function loadPdf(file?:File){
     if(!file)return;if(file.type!=='application/pdf'&&!file.name.toLowerCase().endsWith('.pdf')){setError('Выберите файл в формате PDF.');return}
     setLoading(true);setError('');speechSynthesis.cancel();
-    try{const pdfjs=await import('pdfjs-dist');pdfjs.GlobalWorkerOptions.workerSrc=new URL('pdfjs-dist/build/pdf.worker.min.mjs',import.meta.url).toString();const pdf=await pdfjs.getDocument({data:await file.arrayBuffer()}).promise;const pages:string[]=[];
+    try{const [pdfjs,worker]=await Promise.all([import('pdfjs-dist'),import('pdfjs-dist/build/pdf.worker.min.mjs?url')]);pdfjs.GlobalWorkerOptions.workerSrc=worker.default;const pdf=await pdfjs.getDocument({data:await file.arrayBuffer()}).promise;const pages:string[]=[];
       for(let n=1;n<=pdf.numPages;n++){const content=await(await pdf.getPage(n)).getTextContent();pages.push(content.items.map(i=>'str'in i?i.str:'').join(' '))}
       const chunks=splitText(pages.join(' '));if(!chunks.length)throw new Error('В PDF не найден текст. Возможно, это скан.');setBook({name:file.name.replace(/\.pdf$/i,''),pages:pdf.numPages,chunks});setCurrent(0);setCompleted(-1)
     }catch(e){setError(e instanceof Error?e.message:'Не удалось открыть PDF.')}finally{setLoading(false)}
