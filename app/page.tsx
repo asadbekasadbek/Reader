@@ -1,27 +1,42 @@
 'use client';
 import { ChangeEvent, DragEvent, useEffect, useMemo, useRef, useState } from 'react';
+import type { PDFDocumentProxy } from 'pdfjs-dist';
 
-type Book = { name:string; pages:number; chunks:string[] };
-const splitText=(text:string)=>(text.replace(/\s+/g,' ').trim().match(/[^.!?…]+[.!?…]+|[^.!?…]+$/g)??[]).map(x=>x.trim()).filter(x=>x.length>1);
+type Chunk = { text:string; page:number; x:number; y:number; width:number; height:number };
+type Book = { name:string; pages:number; chunks:Chunk[] };
+
+function PdfPage({doc,pageNumber,chunks,current,completed,playing,onSelect,onPage}:{doc:PDFDocumentProxy;pageNumber:number;chunks:Chunk[];current:number;completed:number;playing:boolean;onSelect:(index:number)=>void;onPage:(page:number)=>void}){
+  const wrap=useRef<HTMLDivElement>(null),canvas=useRef<HTMLCanvasElement>(null);
+  const [scale,setScale]=useState(1),[links,setLinks]=useState<Array<{rect:number[];url?:string;dest?:unknown}>>([]);
+  useEffect(()=>{if(!wrap.current)return;const obs=new ResizeObserver(([entry])=>setScale(Math.max(.5,Math.min(2,(entry.contentRect.width-2)/439.44))));obs.observe(wrap.current);return()=>obs.disconnect()},[]);
+  useEffect(()=>{let alive=true;(async()=>{const page=await doc.getPage(pageNumber);const base=page.getViewport({scale:1});const fitted=Math.max(.5,Math.min(2,(wrap.current?.clientWidth||base.width)/base.width));if(alive)setScale(fitted);const viewport=page.getViewport({scale:fitted});const el=canvas.current;if(!el)return;const ratio=window.devicePixelRatio||1;el.width=Math.floor(viewport.width*ratio);el.height=Math.floor(viewport.height*ratio);el.style.width=`${viewport.width}px`;el.style.height=`${viewport.height}px`;const ctx=el.getContext('2d');if(!ctx)return;await page.render({canvasContext:ctx,viewport,transform:ratio===1?undefined:[ratio,0,0,ratio,0,0]}).promise;const annotations=await page.getAnnotations();if(alive)setLinks(annotations.filter(a=>a.subtype==='Link').map(a=>({rect:a.rect,url:a.url||a.unsafeUrl,dest:a.dest})))})().catch(()=>{});return()=>{alive=false}},[doc,pageNumber,scale]);
+  const pageChunks=chunks.map((chunk,index)=>({chunk,index})).filter(x=>x.chunk.page===pageNumber);
+  async function openDestination(dest:unknown){try{const target=typeof dest==='string'?await doc.getDestination(dest):dest;if(Array.isArray(target)){const ref=target[0];const index=typeof ref==='object'?await doc.getPageIndex(ref):Number(ref);onPage(index+1)}}catch{}}
+  return <div className="pdf-stage" ref={wrap}><div className="pdf-page" style={{width:439.44*scale,height:612.24*scale}}><canvas ref={canvas}/>
+    <div className="pdf-text-layer">{pageChunks.map(({chunk,index})=><button key={index} aria-label={chunk.text} title="Нажмите, чтобы читать отсюда" className={(index<=completed?'read ':'')+(playing&&index===current?'current':'')} style={{left:chunk.x*scale,top:(612.24-chunk.y-chunk.height)*scale,width:Math.max(chunk.width*scale,8),height:Math.max(chunk.height*scale,8)}} onClick={()=>onSelect(index)}><span>{chunk.text}</span></button>)}</div>
+    <div className="pdf-link-layer">{links.map((link,index)=>{const [x1,y1,x2,y2]=link.rect;const style={left:x1*scale,top:(612.24-y2)*scale,width:(x2-x1)*scale,height:(y2-y1)*scale};return link.url?<a key={index} style={style} href={link.url} target="_blank" rel="noreferrer" aria-label="Открыть ссылку"/>:<button key={index} style={style} onClick={()=>openDestination(link.dest)} aria-label="Перейти по ссылке"/>})}</div>
+  </div></div>
+}
 
 export default function Home(){
   const [book,setBook]=useState<Book|null>(null),[loading,setLoading]=useState(false),[error,setError]=useState('');
   const [voices,setVoices]=useState<SpeechSynthesisVoice[]>([]),[voiceURI,setVoiceURI]=useState(''),[rate,setRate]=useState(1);
   const [current,setCurrent]=useState(0),[completed,setCompleted]=useState(-1),[playing,setPlaying]=useState(false),[dragging,setDragging]=useState(false);
-  const input=useRef<HTMLInputElement>(null), indexRef=useRef(0), chunksRef=useRef<string[]>([]);
+  const [pageNumber,setPageNumber]=useState(1);
+  const input=useRef<HTMLInputElement>(null), indexRef=useRef(0), chunksRef=useRef<Chunk[]>([]),pdfRef=useRef<PDFDocumentProxy|null>(null);
   useEffect(()=>{const load=()=>{const list=speechSynthesis.getVoices();setVoices(list);setVoiceURI(v=>v||(list.find(x=>x.lang.startsWith('ru'))??list[0])?.voiceURI||'')};load();speechSynthesis.addEventListener('voiceschanged',load);return()=>{speechSynthesis.cancel();speechSynthesis.removeEventListener('voiceschanged',load)}},[]);
   useEffect(()=>{chunksRef.current=book?.chunks??[]},[book]);
   const progress=useMemo(()=>book?Math.min(100,Math.round((completed+1)/book.chunks.length*100)):0,[book,completed]);
   async function loadPdf(file?:File){
     if(!file)return;if(file.type!=='application/pdf'&&!file.name.toLowerCase().endsWith('.pdf')){setError('Выберите файл в формате PDF.');return}
     setLoading(true);setError('');speechSynthesis.cancel();
-    try{const [pdfjs,worker]=await Promise.all([import('pdfjs-dist'),import('pdfjs-dist/build/pdf.worker.min.mjs?url')]);pdfjs.GlobalWorkerOptions.workerSrc=worker.default;const pdf=await pdfjs.getDocument({data:await file.arrayBuffer()}).promise;const pages:string[]=[];
-      for(let n=1;n<=pdf.numPages;n++){const content=await(await pdf.getPage(n)).getTextContent();pages.push(content.items.map(i=>'str'in i?i.str:'').join(' '))}
-      const chunks=splitText(pages.join(' '));if(!chunks.length)throw new Error('В PDF не найден текст. Возможно, это скан.');setBook({name:file.name.replace(/\.pdf$/i,''),pages:pdf.numPages,chunks});setCurrent(0);setCompleted(-1)
+    try{const [pdfjs,worker]=await Promise.all([import('pdfjs-dist'),import('pdfjs-dist/build/pdf.worker.min.mjs?url')]);pdfjs.GlobalWorkerOptions.workerSrc=worker.default;const pdf=await pdfjs.getDocument({data:await file.arrayBuffer()}).promise;const chunks:Chunk[]=[];
+      for(let n=1;n<=pdf.numPages;n++){const content=await(await pdf.getPage(n)).getTextContent();let line:Chunk|null=null;const flush=()=>{if(line&&line.text.length>1)chunks.push(line);line=null};for(const item of content.items){if(!('str'in item))continue;const text=item.str.replace(/\s+/g,' ').trim();if(!text)continue;const x=item.transform[4],y=item.transform[5],height=Math.max(Math.abs(item.transform[3]),item.height||8);if(line&&Math.abs(line.y-y)<=2&&x>=line.x-2&&x-(line.x+line.width)<30){const right=Math.max(line.x+line.width,x+item.width);line.text+=` ${text}`;line.width=right-line.x;line.height=Math.max(line.height,height)}else{flush();line={text,page:n,x,y,width:item.width,height}}}flush()}
+      if(!chunks.length)throw new Error('В PDF не найден текстовый слой. Для такого скана потребуется OCR.');pdfRef.current=pdf;setBook({name:file.name.replace(/\.pdf$/i,''),pages:pdf.numPages,chunks});setCurrent(0);setCompleted(-1);setPageNumber(1)
     }catch(e){setError(e instanceof Error?e.message:'Не удалось открыть PDF.')}finally{setLoading(false)}
   }
   function speakFrom(start:number){if(!book)return;speechSynthesis.cancel();indexRef.current=start;setCurrent(start);setCompleted(start-1);setPlaying(true);
-    const next=()=>{const i=indexRef.current,text=chunksRef.current[i];if(!text){setPlaying(false);setCompleted(chunksRef.current.length-1);return}setCurrent(i);const u=new SpeechSynthesisUtterance(text);u.rate=rate;u.voice=voices.find(v=>v.voiceURI===voiceURI)??null;u.onend=()=>{setCompleted(i);indexRef.current=i+1;next()};u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))setError('Голос был прерван браузером.');setPlaying(false)};speechSynthesis.speak(u)};next()
+    const next=()=>{const i=indexRef.current,chunk=chunksRef.current[i];if(!chunk){setPlaying(false);setCompleted(chunksRef.current.length-1);return}setCurrent(i);setPageNumber(chunk.page);const u=new SpeechSynthesisUtterance(chunk.text);u.rate=rate;u.voice=voices.find(v=>v.voiceURI===voiceURI)??null;u.onend=()=>{setCompleted(i);indexRef.current=i+1;next()};u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))setError('Голос был прерван браузером.');setPlaying(false)};speechSynthesis.speak(u)};next()
   }
   const choose=(e:ChangeEvent<HTMLInputElement>)=>{loadPdf(e.target.files?.[0]);e.target.value=''};
   const drop=(e:DragEvent<HTMLDivElement>)=>{e.preventDefault();setDragging(false);loadPdf(e.dataTransfer.files?.[0])};
@@ -36,9 +51,9 @@ export default function Home(){
     <section className="features"><article><b>01</b><h3>Начните с любого места</h3><p>Нажмите на предложение — чтение продолжится именно оттуда.</p></article><article><b>02</b><h3>Следите глазами</h3><p>Текущий текст и уже прочитанные строки всегда видны.</p></article><article><b>03</b><h3>Ваш голос, ваш темп</h3><p>Выбирайте голос и скорость, которые подходят именно вам.</p></article></section>
   </main>;
 
-  return <main className="app"><header className="reader-head"><a className="brand" href="#" onClick={e=>{e.preventDefault();speechSynthesis.cancel();setBook(null)}}><i>С</i>Слушай</a><div><strong>{book.name}</strong><span>{book.pages} стр. · {book.chunks.length} фрагментов</span></div><button onClick={()=>{speechSynthesis.cancel();setBook(null)}}>Другой PDF</button></header>
+  return <main className="app"><header className="reader-head"><a className="brand" href="#" onClick={e=>{e.preventDefault();speechSynthesis.cancel();setBook(null)}}><i>С</i>Слушай</a><div><strong>{book.name}</strong><span>{book.pages} стр. · страница {pageNumber}</span></div><button onClick={()=>{speechSynthesis.cancel();setBook(null)}}>Другой PDF</button></header>
     <section className="reader"><aside><p className="eyebrow">Настройки</p><label>Голос<select value={voiceURI} onChange={e=>setVoiceURI(e.target.value)}>{voices.map(v=><option key={v.voiceURI} value={v.voiceURI}>{v.name} · {v.lang}</option>)}</select></label><label>Скорость <b>{rate.toFixed(1)}×</b><input type="range" min="0.6" max="2" step="0.1" value={rate} onChange={e=>setRate(+e.target.value)}/></label><div className="stat"><strong>{progress}%</strong><span>прочитано</span><div className="bar"><i style={{width:`${progress}%`}}/></div></div><p className="hint">Нажмите на любое предложение, чтобы продолжить чтение с него.</p></aside>
-      <article className="paper"><p className="eyebrow">Ваш документ</p><h1>{book.name}</h1><div className="text">{book.chunks.map((chunk,i)=><button key={i} className={(i<=completed?'read ':'')+(playing&&i===current?'current':'')} onClick={()=>speakFrom(i)}>{chunk}</button>)}</div></article></section>
+      <article className="paper pdf-reader"><div className="page-toolbar"><button disabled={pageNumber===1} onClick={()=>setPageNumber(p=>Math.max(1,p-1))}>←</button><strong>{pageNumber} / {book.pages}</strong><button disabled={pageNumber===book.pages} onClick={()=>setPageNumber(p=>Math.min(book.pages,p+1))}>→</button></div>{pdfRef.current&&<PdfPage doc={pdfRef.current} pageNumber={pageNumber} chunks={book.chunks} current={current} completed={completed} playing={playing} onSelect={speakFrom} onPage={setPageNumber}/>}</article></section>
     <footer className="player"><div><small>{playing?'Сейчас звучит':'Готово к чтению'}</small><strong>{book.name}</strong></div><section><button onClick={()=>speakFrom(Math.max(0,current-1))}>−1</button><button className="main" onClick={()=>{if(playing){speechSynthesis.cancel();setPlaying(false)}else speakFrom(current)}}>{playing?'Ⅱ':'▶'}</button><button onClick={()=>speakFrom(Math.min(book.chunks.length-1,current+1))}>+1</button></section><span>{current+1} / {book.chunks.length}</span></footer>
   </main>
 }
