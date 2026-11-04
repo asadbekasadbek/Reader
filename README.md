@@ -1,5 +1,14 @@
 # Reader
 
+[![README views](https://komarev.com/ghpvc/?username=asadbekasadbek-Reader&label=README+views&color=234b38&style=flat-square)](https://github.com/asadbekasadbek/Reader/graphs/traffic)
+[![Release downloads](https://img.shields.io/github/downloads/asadbekasadbek/Reader/Reader.zip?style=flat-square&label=Downloads&displayAssetName=false&color=234b38)](https://github.com/asadbekasadbek/Reader/releases)
+[![GitHub stars](https://img.shields.io/github/stars/asadbekasadbek/Reader?style=flat-square&color=234b38)](https://github.com/asadbekasadbek/Reader/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/asadbekasadbek/Reader?style=flat-square&color=234b38)](https://github.com/asadbekasadbek/Reader/forks)
+
+[![Latest release](https://img.shields.io/github/v/release/asadbekasadbek/Reader?style=flat-square&label=Version&color=b76d47)](https://github.com/asadbekasadbek/Reader/releases/latest)
+[![Chrome 138+](https://img.shields.io/badge/Chrome-138%2B-234b38?style=flat-square)](https://github.com/asadbekasadbek/Reader#installation-and-updates)
+[![Interface languages: English, Russian, Uzbek](https://img.shields.io/badge/UI-EN%20%7C%20RU%20%7C%20UZ-234b38?style=flat-square)](https://github.com/asadbekasadbek/Reader#interface-language)
+
 [English](#english) · [Русский](#русский)
 
 ## English
@@ -8,9 +17,17 @@
 
 A Chrome extension with two main actions, local translation, and downloadable neural voices. No accounts, API keys, or tokens are required. Current version: **3.2.7**.
 
+[**Download Reader.zip**](https://github.com/asadbekasadbek/Reader/releases/latest/download/Reader.zip) · [All releases](https://github.com/asadbekasadbek/Reader/releases) · [Report a bug](https://github.com/asadbekasadbek/Reader/issues/new)
+
+### Repository statistics
+
+- **README views** counts loads of the counter badge since it was added. It is approximate, not a count of unique visitors or the repository's complete historical traffic.
+- **Downloads** counts downloads of `Reader.zip` from GitHub Releases across all versions. Direct repository file downloads, source-code ZIPs, and clones are not included.
+- **Stars** and **Forks** update from GitHub. Contributors with push access can see detailed repository traffic in [Insights → Traffic](https://github.com/asadbekasadbek/Reader/graphs/traffic).
+
 ### Installation and updates
 
-1. Extract `public/reader-extension.zip`.
+1. Download [Reader.zip](https://github.com/asadbekasadbek/Reader/releases/latest/download/Reader.zip) and extract it. The same archive is available at `public/reader-extension.zip` in the repository.
 2. Open `chrome://extensions` and enable **Developer mode**.
 3. Click **Load unpacked** and select the **Reader** folder from the archive. The project also includes a ready-to-load folder at `public/Reader`.
 4. Pin Reader to the Chrome toolbar. Choose a listening language and start reading. Reader detects the original language and prepares translation automatically. You can change the voice in settings.
@@ -110,9 +127,17 @@ Sources: [Chrome Translator API](https://developer.chrome.com/docs/ai/translator
 
 Расширение Chrome с двумя главными кнопками, локальным переводом и скачиваемыми нейронными голосами. Аккаунты, API-ключи и токены не нужны. Текущая версия — **3.2.7**.
 
+[**Скачать Reader.zip**](https://github.com/asadbekasadbek/Reader/releases/latest/download/Reader.zip) · [Все версии](https://github.com/asadbekasadbek/Reader/releases) · [Сообщить об ошибке](https://github.com/asadbekasadbek/Reader/issues/new)
+
+### Статистика репозитория
+
+- **README views** считает загрузки значка с момента его добавления. Это приблизительное число, а не количество уникальных посетителей или полная история просмотров репозитория.
+- **Downloads** считает скачивания `Reader.zip` из GitHub Releases за все версии. Загрузка файлов из репозитория, архивов исходного кода и клонирование сюда не входят.
+- **Stars** и **Forks** обновляются по данным GitHub. Участники с правом записи могут посмотреть подробную статистику в [Insights → Traffic](https://github.com/asadbekasadbek/Reader/graphs/traffic).
+
 ### Установка и обновление
 
-1. Распакуйте `public/reader-extension.zip`.
+1. Скачайте [Reader.zip](https://github.com/asadbekasadbek/Reader/releases/latest/download/Reader.zip) и распакуйте его. Этот же архив есть в репозитории: `public/reader-extension.zip`.
 2. В `chrome://extensions` включите «Режим разработчика».
 3. Нажмите «Загрузить распакованное расширение» и выберите папку **Reader** из архива. В проекте также есть готовая папка `public/Reader`.
 4. Закрепите Reader на панели Chrome. Выберите язык озвучки и начните чтение. Reader сам определит язык оригинала и подготовит перевод. Голос можно изменить в настройках.
