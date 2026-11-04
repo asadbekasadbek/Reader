@@ -1,8 +1,116 @@
-# Reader — сайты и PDF на вашем языке
+# Reader
+
+[English](#english) · [Русский](#русский)
+
+## English
+
+**Websites and PDFs in your language.**
+
+A Chrome extension with two main actions, local translation, and downloadable neural voices. No accounts, API keys, or tokens are required. Current version: **3.2.7**.
+
+### Installation and updates
+
+1. Extract `public/reader-extension.zip`.
+2. Open `chrome://extensions` and enable **Developer mode**.
+3. Click **Load unpacked** and select the **Reader** folder from the archive. The project also includes a ready-to-load folder at `public/Reader`.
+4. Pin Reader to the Chrome toolbar. Choose a listening language and start reading. Reader detects the original language and prepares translation automatically. You can change the voice in settings.
+5. To update, replace the files in the folder you already loaded and click **Reload** for Reader in `chrome://extensions`. Then reload websites and Reader PDF tabs.
+
+Requires desktop Chrome 138 or later. The extension is not yet published in the Chrome Web Store. The archive includes all executable files; reading does not require the project's server. Translation models download automatically when reading starts; voices are installed separately at the user's choice. The `/install` page provides the archive and installation instructions.
+
+Version 3.0.2 fixed the “The requested language options are not supported” error: unsupported languages are routed to NLLB without calling Chrome's translation API. In automatic mode, a Chrome initialization failure also falls back to an installed NLLB model. If the model is missing, the player preserves the reading position and offers translation setup.
+
+Version 3.0.3 arranged the language controls in reading order: the original language with automatic detection first, followed by the translation and listening language.
+
+Version 3.1.0 prepares translation automatically when reading starts. Reader downloads the Chrome language pair or NLLB model, shows progress and the NLLB download size, and continues with the same fragment. Pausing prevents playback from starting after the download; stopping cancels preparation. After a network interruption, press **Resume** to retry.
+
+Version 3.1.1 added a switch next to **⌖ Start from the selected place** to control the **Read** button near selected text. The preference is saved immediately and matches the option in settings. When enabled, Chrome requests website access, and the button becomes available on already-open ordinary web pages. Disabling it hides the button immediately while preserving the language, voice, and reading position.
+
+### Interface language
+
+Since version 3.2.0, the extension interface is fully available in **English, Русский, and O‘zbekcha**. The selector is in the header of the Reader popup, settings, and PDF player. Your choice is saved immediately and applies to the website's floating player, Chrome context menu, language names, tooltips, notifications, downloads, and errors. New installations follow Chrome's interface language; existing installations keep Russian until another language is selected.
+
+The interface language and listening language are independent settings. Changing the interface language preserves the original document, listening language, voice, reading position, read markers, and active download. System voice names come from the operating system. PDF content stays in its original language; voice preview phrases use the selected listening language. Chrome's own dialogs use the browser's language.
+
+Translations are stored in `extension/_locales/en`, `ru`, and `uz`. The build checks catalogue completeness and message parameters, then creates local modules for the extension pages and isolated website player. Interface translation does not use the internet or NLLB models.
+
+Version 3.2.1 optimized interface updates without changing reading behavior. Language and voice labels are calculated once per interface language; player progress no longer rebuilds the language list or repeatedly requests the voice catalogue. Model installation, preference changes, and website access changes refresh the data. The website player's localization bundle uses UTF-8 without unnecessary character escaping.
+
+Version 3.2.7 indexes the current PDF page's text rows; unchanged reading progress no longer rescans the entire document. When collecting website text, element visibility checks are reused only within a single extraction pass. Reading order, source identifiers, history, and appearance are preserved.
+
+### Websites and PDFs
+
+**⌖ Start from the selected place.** If text is selected, reading starts at the selection and continues through the article. Otherwise, choose a paragraph. Press `Escape` to cancel picking a starting point. The context menu and `Alt+Shift+R` shortcut (`Option+Shift+R` on macOS) are also available.
+
+**↑ Upload PDF.** The document opens immediately in a separate Chrome tab. Click a line to start reading there and continue through the document, automatically moving between pages. PDFs are stored locally; **Delete PDF** in the header removes the document and immediately clears the display.
+
+The listening language can differ from the original. For example, the website keeps its English text while the voice reads a Russian translation. The currently spoken fragment is highlighted in red; completed fragments are green. Choosing a paragraph again preserves existing green markers. Reading continues until the queue ends or you pause or stop it.
+
+Language, voice, and translator controls are available in the website player, PDF player, and Reader popup. Switching them preserves the position and markers. Paused reading does not resume automatically.
+
+### Install and change voices
+
+In settings, choose a language, then a voice engine and voice. The model size is shown before installation. You can keep several models, listen to a preview phrase, and remove or install other voices. After a preview, the previous document is restored on pause at the same position.
+
+- **Piper** — a large voice catalogue with different sounds and quality levels. Models with multiple speakers offer a separate speaker selector.
+- **MMS** — alternative local voices, including Russian and Uzbek. Most models are about 37 MB; the Uzbek model is about 109 MB. The Uzbek model was trained on Cyrillic text; Reader prepares Latin Uzbek text for synthesis. The original text and highlighting are preserved.
+- **System voices** — voices available on your device. Additional voices are installed through the operating system's settings. Online voices are marked in the list.
+- **Automatic** — Reader tries the selected installed neural voice, other installed models for that language, and then a local system voice. Automatic voice selection uses models that are already installed and does not include online system voices.
+
+After installation, Piper and MMS synthesize speech on the device through WASM/ONNX Runtime. Quality and pronunciation depend on the model; the preview phrase helps you choose a suitable voice.
+
+### Choose a translator
+
+- **Chrome** — fast local translation for language pairs supported by the browser. During initial setup, Chrome may download a language pack; the browser determines its size.
+- **NLLB-200** — one downloadable model of about **870 MB**, with a catalogue of **202 language and script variants**. Once installed, the model runs locally and works with different pairs without downloading the weights again. Translation can be slow on less powerful computers.
+- **Automatic** — Reader chooses a translator, downloads the required Chrome language pair or NLLB model, and continues reading. If Chrome initialization or translation fails, Reader prepares NLLB for a supported pair. You do not need to open settings separately to install translation.
+
+Choose the original language or leave automatic detection enabled. If detection is incorrect, select the source language manually. Missing translation is not replaced by reading the foreign original with a voice for another language: Reader prepares a supported model automatically. If the language cannot be detected or is absent from the catalogue, Reader asks you to specify the languages.
+
+Translation and speech coverage differ: **202 translation variants do not mean 202 neural voices are available**. For each language, settings show the number of Piper/MMS models and available system voices. If no voice is available, install a system voice through your operating system or choose another supported language.
+
+The website player, PDF player, and Reader popup show progress while translation is prepared automatically. The first NLLB launch may require a download of about 870 MB; its weights do not need to be downloaded again. Pausing suspends speech while translation may continue downloading. Stopping cancels preparation. You can also install translation in advance through settings. Completed NLLB/MMS files are retained for retries; unfinished downloads can be removed under **My models**. Removing an active model pauses reading and preserves the position. Chrome manages its own language packs.
+
+### Privacy, licenses, and limitations
+
+- Piper, MMS, NLLB, and Chrome's Translator API process text locally. Internet access is needed to install models from Hugging Face. Website and PDF text is not sent to a translation or neural speech service. A selected online system voice may send text to its provider.
+- **NLLB and MMS use the CC-BY-NC 4.0 license — noncommercial use.** Piper's terms depend on the individual voice; its model card is linked before installation. Component licenses are listed in `extension/THIRD_PARTY.md`.
+- Uzbek MMS uses the community ONNX conversion `davron112/mms-tts-uzb-cyrl-onnx` of Meta's original `facebook/mms-tts-uzb-script_cyrillic` model. Other MMS models and NLLB use Xenova conversions. File revisions and sizes are pinned in the catalogue. No model executable code is run from the network.
+- PDFs are stored in IndexedDB until deleted. The reading queue lives in the browser session and is removed when reading stops. Markers without document text are kept for the session. Models remain in the Chrome profile until the user removes them or clears the extension's data.
+- The main actions use `activeTab`. Persistent website access is requested separately, only for the optional button near selected text.
+- Chrome blocks injected highlighting on its internal pages and in the Chrome Web Store. For PDFs, upload the file in Reader.
+- Scanned PDFs require OCR; image text recognition is not included. Highlighting marks website paragraphs and PDF lines, rather than every word of the translation.
+- Some websites using canvas, closed shadow roots, or separate iframes do not expose accessible text.
+- PDFs can be up to 150 MB; each reading queue can contain up to 500,000 characters. You can start reading a large document from a later page.
+- The web PDF player is retained; the engines and catalogue described here apply to the Chrome extension.
+
+### Development
+
+```sh
+pnpm install
+pnpm dev
+```
+
+```sh
+node scripts/generate-catalog.mjs
+pnpm test:extension
+pnpm exec tsc --noEmit
+pnpm build
+```
+
+The catalogue generator uses saved metadata in `scripts/catalog-data/`. The build bundles local PDF.js, Piper, Transformers.js, ONNX Runtime, and language detection, then creates `public/reader-extension.zip`. Model weights are not included in the archive. The build also updates the ready-to-load unpacked folder at `public/Reader/`.
+
+Sources: [Chrome Translator API](https://developer.chrome.com/docs/ai/translator-api), [Piper](https://huggingface.co/rhasspy/piper-voices), [NLLB ONNX and license](https://huggingface.co/Xenova/nllb-200-distilled-600M), [Russian MMS](https://huggingface.co/Xenova/mms-tts-rus), [Uzbek MMS — original](https://huggingface.co/facebook/mms-tts-uzb-script_cyrillic), [Uzbek ONNX conversion](https://huggingface.co/davron112/mms-tts-uzb-cyrl-onnx), [load an unpacked extension](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked).
+
+---
+
+## Русский
+
+**Сайты и PDF на вашем языке.**
 
 Расширение Chrome с двумя главными кнопками, локальным переводом и скачиваемыми нейронными голосами. Аккаунты, API-ключи и токены не нужны. Текущая версия — **3.2.7**.
 
-## Установка и обновление
+### Установка и обновление
 
 1. Распакуйте `public/reader-extension.zip`.
 2. В `chrome://extensions` включите «Режим разработчика».
@@ -20,11 +128,11 @@ Chrome 138+ на компьютере. Расширение ещё не опуб
 
 В версии 3.1.1 рядом с «⌖ Начать с выбранного места» добавлен переключатель кнопки «Читать» у выделенного текста. Настройка сохраняется сразу и совпадает с настройкой в разделе параметров. При включении Chrome запрашивает доступ к сайтам; кнопка начинает работать на открытых обычных страницах. Выключение сразу скрывает её, сохраняя язык, голос и место чтения.
 
-## Язык интерфейса
+### Язык интерфейса
 
 В версии 3.2.0 интерфейс расширения полностью доступен на **English, Русский и O‘zbekcha**. Переключатель находится в шапке окна Reader, настроек и PDF-плеера. Выбор сохраняется сразу и применяется к плавающему плееру сайта, контекстному меню Chrome, названиям языков, подсказкам, уведомлениям, загрузкам и ошибкам. Новая установка учитывает язык Chrome; прежние установки сохраняют русский интерфейс до выбора другого языка.
 
-Язык интерфейса и язык озвучки — независимые настройки. Переключение интерфейса сохраняет оригинал документа, язык чтения, голос, позицию, прочитанные отметки и текущую загрузку. Имена системных голосов предоставляет ОС. Текст PDF и пробные фразы остаются на выбранном языке озвучки. Служебные окна самого Chrome используют язык браузера.
+Язык интерфейса и язык озвучки — независимые настройки. Переключение интерфейса сохраняет оригинал документа, язык чтения, голос, позицию, прочитанные отметки и текущую загрузку. Имена системных голосов предоставляет ОС. Текст PDF остаётся на языке оригинала; пробные фразы — на выбранном языке озвучки. Служебные окна самого Chrome используют язык браузера.
 
 Переводы находятся в `extension/_locales/en`, `ru`, `uz`. Сборка проверяет полноту словарей и параметры сообщений и создаёт локальные модули для окон расширения и изолированного плеера сайта. Перевод интерфейса не использует интернет или модели NLLB.
 
@@ -32,7 +140,7 @@ Chrome 138+ на компьютере. Расширение ещё не опуб
 
 В версии 3.2.7 текстовый слой PDF использует индекс строк текущей страницы; неизменившийся прогресс чтения не сканирует весь документ повторно. При сборе текста сайта проверка видимости элемента переиспользуется только внутри одного прохода. Порядок чтения, исходные идентификаторы, история и оформление сохранены.
 
-## Сайт и PDF
+### Сайт и PDF
 
 **⌖ Начать с выбранного места.** Если текст выделен, чтение начинается с выделения и продолжается дальше по статье. Иначе укажите абзац. `Escape` отменяет выбор. Доступны контекстное меню и `Alt+Shift+R` (`Option+Shift+R` на macOS).
 
@@ -42,7 +150,7 @@ Chrome 138+ на компьютере. Расширение ещё не опуб
 
 Язык, голос и переводчик доступны в плеере сайта, PDF и окне Reader. Переключение сохраняет позицию и отметки. Чтение, которое было на паузе, не запускается само.
 
-## Установить и сменить голос
+### Установить и сменить голос
 
 В настройках выберите язык, затем движок и голос. Размер модели виден до установки. Можно держать несколько моделей, слушать пробную фразу, удалять и устанавливать другие. Проба возвращает прежний документ на паузу на том же месте.
 
@@ -53,7 +161,7 @@ Chrome 138+ на компьютере. Расширение ещё не опуб
 
 После установки Piper и MMS синтезируют звук на устройстве через WASM/ONNX Runtime. Качество и произношение зависят от модели; пробная фраза помогает выбрать подходящую.
 
-## Переводчик на выбор
+### Переводчик на выбор
 
 - **Chrome** — быстрый локальный перевод для поддерживаемых браузером пар. При первой настройке Chrome может скачать языковой пакет; размер определяет браузер.
 - **NLLB-200** — одна скачиваемая модель примерно **870 МБ**, каталог из **202 языковых и письменных вариантов**. После установки модель работает локально и доступна для разных пар без повторной загрузки весов. На слабом компьютере перевод может быть медленным.
@@ -65,7 +173,7 @@ Chrome 138+ на компьютере. Расширение ещё не опуб
 
 В плеере сайта, PDF и окне Reader виден прогресс автоматической подготовки перевода. Первый запуск NLLB может потребовать загрузку примерно 870 МБ; повторная загрузка весов не нужна. Пауза приостанавливает озвучку, пока перевод может догружаться. Остановка отменяет подготовку. В настройках также можно установить перевод заранее. Для NLLB/MMS готовые файлы сохраняются для повторной попытки; в «Мои модели» можно удалить незавершённую загрузку. Удаление активной модели ставит чтение на паузу и сохраняет позицию. Пакетами Chrome управляет сам браузер.
 
-## Приватность, лицензии и ограничения
+### Приватность, лицензии и ограничения
 
 - Piper, MMS, NLLB и Translator API Chrome обрабатывают текст локально. Интернет нужен для установки моделей из Hugging Face. Текст сайта и PDF не отправляется сервису перевода или нейронной озвучки. Выбранный системный онлайн-голос может передавать текст своему поставщику.
 - **NLLB и MMS имеют лицензию CC-BY-NC 4.0 — некоммерческое использование.** У Piper условия зависят от конкретного голоса; ссылка на карточку модели есть перед установкой. Лицензии компонентов перечислены в `extension/THIRD_PARTY.md`.
@@ -78,7 +186,7 @@ Chrome 138+ на компьютере. Расширение ещё не опуб
 - PDF до 150 МБ; очередь до 500 000 символов за запуск. Большой документ можно читать с более поздней страницы.
 - Веб-версия PDF-плеера сохранена; движки и каталог из этого документа относятся к расширению Chrome.
 
-## Разработка
+### Разработка
 
 ```sh
 pnpm install
