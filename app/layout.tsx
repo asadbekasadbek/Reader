@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Слушай — PDF в живом голосе',
-  description: 'Загрузите PDF, слушайте с любого места и следите за подсветкой текста.',
+  title: 'Reader — PDF и статьи вслух',
+  description: 'Reader: слушайте PDF и веб-страницы с любого места. Расширение Chrome с нейронными голосами и сохранением языка.',
 };
 
 export default function RootLayout({

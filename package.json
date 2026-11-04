@@ -1,5 +1,5 @@
 {
-  "name": "sites-project",
+  "name": "reader",
   "version": "0.1.0",
   "private": true,
   "engines": {
@@ -7,12 +7,20 @@
   },
   "scripts": {
     "dev": "vinext dev",
-    "build": "vinext build",
+    "build": "node scripts/build-extension.mjs && vinext build",
     "start": "vinext start",
-    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "build:extension": "node scripts/build-extension.mjs",
+    "test:extension": "node --test tests/extension*.test.mjs"
   },
   "dependencies": {
+    "@diffusionstudio/piper-wasm": "1.0.0",
+    "@huggingface/transformers": "3.8.1",
+    "@mintplex-labs/piper-tts-web": "1.0.3",
+    "franc": "6.2.0",
+    "iso-639-3": "3.0.1",
     "next": "16.2.6",
+    "onnxruntime-web": "1.18.0",
     "pdfjs-dist": "^6.2.108",
     "react": "19.2.6",
     "react-dom": "19.2.6"
@@ -27,6 +35,7 @@
     "@types/react-dom": "19.2.3",
     "@vitejs/plugin-react": "6.0.2",
     "@vitejs/plugin-rsc": "0.5.26",
+    "esbuild": "0.27.4",
     "eslint": "9.39.4",
     "eslint-config-next": "16.2.6",
     "react-server-dom-webpack": "19.2.6",

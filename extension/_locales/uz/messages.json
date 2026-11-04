@@ -1,0 +1,1040 @@
+{
+  "m_0530a584474b": {
+    "message": " Hamjamiyat ONNX konversiyasi."
+  },
+  "m_4502ffe211d8": {
+    "message": " · onlayn"
+  },
+  "m_74656487c7a8": {
+    "message": " · o‘rnatilgan"
+  },
+  "m_883817f1999f": {
+    "message": " MB"
+  },
+  "m_4648c971f152": {
+    "message": " ta til varianti"
+  },
+  "m_fa056efb447b": {
+    "message": " ta MMS modeli"
+  },
+  "m_a8d17e5b14a2": {
+    "message": " ta Piper modeli"
+  },
+  "m_67aa4188512a": {
+    "message": "Chrome · tezkor mahalliy tarjima"
+  },
+  "m_53a06ed43e33": {
+    "message": "Chrome bu sahifaga kirishni cheklaydi. PDF uchun Reader ichidagi “PDF yuklash” tugmasidan foydalaning."
+  },
+  "m_1092d9d864dd": {
+    "message": "Chrome {p0} tarjimasini qo‘llab-quvvatlamaydi yoki ishga tushira olmaydi."
+  },
+  "m_b18d7be9deb5": {
+    "message": "Chrome bu tillar juftligini qo‘llab-quvvatlamaydi. Tarjimon sifatida NLLB-200 ni tanlang."
+  },
+  "m_c933ca289061": {
+    "message": "Chrome saytlarga kirishga ruxsat bermadi. Belgilangan matn yonidagi tugma o‘chiq qoladi."
+  },
+  "m_de1a8042cec9": {
+    "message": "Chrome ovozni ijro etishga ruxsat bermadi. “Davom ettirish”ni bosing."
+  },
+  "m_c0dfcd9912f4": {
+    "message": "Chrome oddiy saytlarga kirish uchun alohida ruxsat so‘raydi."
+  },
+  "m_118e7db22bcd": {
+    "message": "Til paketi hajmini Chrome belgilaydi. Tarjima qurilmada bajariladi."
+  },
+  "m_5f722de98d69": {
+    "message": "MMS · muqobil ovoz tizimi"
+  },
+  "m_68d67ecbc651": {
+    "message": "NLLB-200 · ko‘proq tillar"
+  },
+  "m_6f3214b22eff": {
+    "message": "NLLB-200 tanlangan tillar juftligini qo‘llab-quvvatlamaydi."
+  },
+  "m_4f2a0fd0c393": {
+    "message": "NLLB-200: taxminan 870 MB, shaxsiy notijoriy foydalanish uchun. Birinchi ishga tushirish vaqt olishi mumkin."
+  },
+  "m_bdb524b231c8": {
+    "message": "NLLB-200: barcha qo‘llab-quvvatlanadigan til juftliklari uchun bitta model · {p0}."
+  },
+  "m_306460460982": {
+    "message": "PDF o‘chirildi"
+  },
+  "m_c6036b0bddf9": {
+    "message": "PDF o‘chirildi, lekin ayrim resurslarni bo‘shatib bo‘lmadi: "
+  },
+  "m_04081d40cad9": {
+    "message": "Piper · ovozlarning keng tanlovi"
+  },
+  "m_c0aa1c0ea792": {
+    "message": "Reader · Tanlangan joydan o‘qish"
+  },
+  "m_e5ee9a0d1c71": {
+    "message": "Reader · Belgilangan joydan davom etib o‘qish"
+  },
+  "m_04aaaa607978": {
+    "message": "Reader ovozni tayyorlamoqda…"
+  },
+  "actionTitle": {
+    "message": "Reader — ovoz chiqarib o‘qish"
+  },
+  "m_1431555e17c3": {
+    "message": "Reader — tillar va tizimlar"
+  },
+  "m_f4cc65280e48": {
+    "message": "Reader: belgilangan matnni o‘qish"
+  },
+  "m_ac09e8d0c553": {
+    "message": "{count} ta til varianti"
+  },
+  "m_7635f02db53b": {
+    "message": "{count} ta MMS modeli"
+  },
+  "m_42e9baa6f08a": {
+    "message": "{count} ta Piper modeli"
+  },
+  "m_9c7b0e413f36": {
+    "message": "{p0} · {p1}. Bir nechta modelni saqlab, ularni almashtirishingiz mumkin.{p2}"
+  },
+  "m_a9eb75649164": {
+    "message": "{p0} · mahalliy neyron ovoz"
+  },
+  "m_5ff09e8fba2f": {
+    "message": "{p0} · mahalliy neyron ovoz"
+  },
+  "m_136dc1aa9fb1": {
+    "message": "{p0} Tarjima sozlamalarida NLLB-200 ni tanlang va kerak bo‘lsa modelni o‘rnating."
+  },
+  "m_a2958d7d4da0": {
+    "message": "{p0} sahifa · fayl shu qurilmada"
+  },
+  "m_8dca2f783130": {
+    "message": "Avto"
+  },
+  "m_353cf589e95b": {
+    "message": "Avtomatik"
+  },
+  "m_7ad690727629": {
+    "message": "Avtomatik · Chrome / NLLB"
+  },
+  "m_484d6e2d1062": {
+    "message": "Avtomatik · o‘rnatilgan ovoz"
+  },
+  "m_6ed70be3864b": {
+    "message": "Avtomatik · o‘rnatilgan mahalliy yoki tizim ovozi"
+  },
+  "m_7b7232d8d17b": {
+    "message": "Avtomatik — Chrome yoki o‘rnatilgan NLLB"
+  },
+  "m_2f89a6021558": {
+    "message": "Avtomatik — eng mos o‘rnatilgan ovozlar"
+  },
+  "m_864fb703feac": {
+    "message": "Avtomatik tanlash"
+  },
+  "m_fe052be72c19": {
+    "message": "Hisob, API kaliti va token talab qilinmaydi. Modellar o‘rnatilgach, Piper, MMS, NLLB va Chrome tarjimasi qurilmada ishlaydi. Onlayn tizim ovozlari internetdan foydalanishi mumkin. Tarjima va o‘qish tillari farq qiladi; tanlangan til uchun mavjud imkoniyatlar ko‘rsatiladi."
+  },
+  "m_9135f598c43e": {
+    "message": "Hisob, kalit va tokenlarsiz"
+  },
+  "m_a7a9afc1fe0e": {
+    "message": "Ko‘proq tillar."
+  },
+  "m_7339c829d1ac": {
+    "message": "Avtomatik rejimda tanlangan ovoz ishlamasa, boshqa o‘rnatilgan ovoz sinab ko‘riladi."
+  },
+  "m_a98038f3ad35": {
+    "message": "Bu PDFda matn qatlami yo‘q. Skanerlangan hujjat uchun avval matnni tanib olish (OCR) kerak."
+  },
+  "m_7066912dd34d": {
+    "message": "Ovoz varianti"
+  },
+  "m_b32cbf053b90": {
+    "message": "Sizning PDF faylingiz"
+  },
+  "m_3a79a6b97bca": {
+    "message": "Sizning tilingiz. Sizning ovozingiz."
+  },
+  "m_3ec1181e2bb3": {
+    "message": "Ovozni sinash uchun tanlangan tilda qisqa jumla kiriting."
+  },
+  "m_257dd4223f4f": {
+    "message": "O‘qish uchun PDF tanlang"
+  },
+  "m_4f1d4d36b5b8": {
+    "message": "Hajmi 150 MB dan oshmagan PDF tanlang."
+  },
+  "m_b3b7e9d15054": {
+    "message": "PDF faylni tanlang."
+  },
+  "m_16081ab269b7": {
+    "message": "Matnli xatboshini tanlang. Bekor qilish uchun Escape bosing."
+  },
+  "m_e8a373493579": {
+    "message": "Ovoz tanlang"
+  },
+  "m_36062c3c1d2e": {
+    "message": "Joriy til uchun ovoz tanlang."
+  },
+  "m_a7516f0b9741": {
+    "message": "Qo‘llab-quvvatlanadigan tillar juftligini tanlang."
+  },
+  "m_cc57f2d27351": {
+    "message": "O‘qishni boshlash uchun satr tanlang"
+  },
+  "m_7f9b74e51f91": {
+    "message": "O‘zingizga qulay"
+  },
+  "m_da5b9a4ac5a8": {
+    "message": "Qurilmangizdan fayl tanlang"
+  },
+  "m_32c8a885ee31": {
+    "message": "Tilni tanlab, o‘qishni boshlang — tarjima avtomatik tayyorlanadi. Asl matn o‘z joyida qoladi va belgilanadi."
+  },
+  "m_d17a32c79cf3": {
+    "message": "Tanlangan ovoz hali o‘rnatilmagan"
+  },
+  "m_df4a8f5fd03b": {
+    "message": "Tanlangan neyron ovoz"
+  },
+  "m_ed6cb678b9dc": {
+    "message": "Avtomatik tanlash"
+  },
+  "m_7e8c0b330f2e": {
+    "message": "Sozlamalarda ovoz tanlash →"
+  },
+  "m_24a0d703afd4": {
+    "message": "Ovoz"
+  },
+  "m_e7e44492e62f": {
+    "message": "Ovoz "
+  },
+  "m_8f6b214ce214": {
+    "message": "Ovoz tanlandi. Sozlamalar saqlandi."
+  },
+  "m_0bb04650e3d4": {
+    "message": "O‘qish ovozi"
+  },
+  "m_556444559703": {
+    "message": "Ovoz to‘liq yuklanmadi. Qayta o‘rnatib ko‘ring."
+  },
+  "m_c6dbd127ada0": {
+    "message": "Ovoz ijro etilmoqda. Sozlamalar saqlandi."
+  },
+  "m_00e141d268aa": {
+    "message": "O‘qish uzildi. Mahalliy neyron ovozni o‘rnatib ko‘ring."
+  },
+  "m_c99244006358": {
+    "message": "Ovoz o‘rnatildi"
+  },
+  "m_15d594925925": {
+    "message": "O‘rnatish mumkin bo‘lgan ovozlar ro‘yxat boshida"
+  },
+  "m_6afead2583b2": {
+    "message": "Ovoz va tarjimani o‘zingiz tanlang"
+  },
+  "m_12097df3b82b": {
+    "message": "Qurilma ovozlari darhol mavjud. Qo‘shimcha tizim ovozlari operatsion tizim sozlamalarida o‘rnatiladi; ayrimlariga internet kerak."
+  },
+  "m_15e68d3b27fc": {
+    "message": "Ovoz tayyorlanmoqda…"
+  },
+  "m_c128b52b44c7": {
+    "message": "Tabiiy ovoz tayyorlanmoqda…"
+  },
+  "m_a6e727818858": {
+    "message": "Tarjima tayyorlanmoqda…"
+  },
+  "m_9cc26525c725": {
+    "message": "Sinov uchun o‘qish tayyorlanmoqda…"
+  },
+  "m_bb6127918af9": {
+    "message": "Matn tayyorlanmoqda {p0}/{p1}"
+  },
+  "m_20aba83e6a98": {
+    "message": "Qolgan sahifalar matni tayyorlanmoqda. Bu biroz vaqt olishi mumkin."
+  },
+  "m_216b47e59fb9": {
+    "message": "O‘qishga tayyorlanmoqda…"
+  },
+  "m_7e0130118baa": {
+    "message": "Neyron ovoz tizimi"
+  },
+  "m_609c66ae5c1a": {
+    "message": "Tarjima tizimi"
+  },
+  "m_d579707be1ce": {
+    "message": "O‘rnatish mumkin: Piper {p0}, MMS {p1}. Tizim ovozlari: {p2}. {p3}"
+  },
+  "m_bb6f0a1ff42c": {
+    "message": "Yuklab olish hajmi: {p0}. O‘rnatilgach qurilmada ishlaydi."
+  },
+  "m_f756123ee3ee": {
+    "message": "Bu tillar uchun mahalliy tarjima hozircha mavjud emas. Tinglash uchun boshqa til tanlang."
+  },
+  "m_33e35f87113b": {
+    "message": "Bu til uchun katalogda hali neyron model yo‘q. Qurilmadagi tizim ovozlarini tekshiring yoki boshqa til tanlang."
+  },
+  "m_fcf2381e06f6": {
+    "message": "Qurilmada bu til uchun hozircha ovoz mavjud emas."
+  },
+  "m_90ca6654bc52": {
+    "message": "Bu til uchun ovoz o‘rnatilmagan. Sozlamalarda Piper yoki MMS o‘rnating yoxud boshqa tizim ovozi yoki tilni tanlang."
+  },
+  "m_09029fad33a9": {
+    "message": "Tanlangan tizimda bu tillar juftligi uchun model yo‘q. Boshqa tizim yoki tilni sinab ko‘ring."
+  },
+  "m_9ddf4977ed9d": {
+    "message": "Hujjat shu qurilmada qoladi."
+  },
+  "m_eba8ff414818": {
+    "message": "Saytlarga kirishga ruxsat berilmadi. Qolgan sozlamalarni saqlashingiz mumkin."
+  },
+  "m_af2533f5498f": {
+    "message": "Mavjud tizim ovozlari: "
+  },
+  "m_89ffee6ce2d1": {
+    "message": "Tarjima yuklab olinmoqda · {engine} · {progress}%"
+  },
+  "m_a7efdd348317": {
+    "message": "Tarjima yuklab olinmoqda · {engine} · {progress}% · {size} MB"
+  },
+  "m_f5bd82ee18ed": {
+    "message": "Tarjima yuklab olinmoqda · {p0} · {p1}%{p2}"
+  },
+  "m_722acb46f3e9": {
+    "message": "Qurilmaga yuklab olish"
+  },
+  "m_a9587464c999": {
+    "message": "Yuklab olish bekor qilindi. O‘rnatilgan modellar saqlanadi; tugallanmagan yuklashni davom ettirish yoki o‘chirish mumkin."
+  },
+  "m_db491ef5033f": {
+    "message": "Yuklab olinmoqda…"
+  },
+  "m_a7a4033657e8": {
+    "message": "Yopish"
+  },
+  "m_6fab372b04ad": {
+    "message": "Bu sozlamani faqat Reader oynasida o‘zgartirish mumkin."
+  },
+  "m_38f9a5f4cbc9": {
+    "message": "Belgilangan matn yonidagi “O‘qish” tugmasi"
+  },
+  "m_44b5f27bc562": {
+    "message": "Belgilangan matn yonidagi “O‘qish” tugmasi:"
+  },
+  "m_09436652cd24": {
+    "message": "Tanlangan tilda qisqa jumla"
+  },
+  "m_46961ddcc79d": {
+    "message": "Mahalliy tizim to‘xtatildi."
+  },
+  "m_8d640a8a835e": {
+    "message": "Mahalliy tarjimon bo‘sh matn qaytardi."
+  },
+  "m_3f3afcbceff0": {
+    "message": "Eng mos o‘rnatilgan ovoz"
+  },
+  "m_40f1c9e17594": {
+    "message": "Model bo‘sh tarjima qaytardi. Boshqa tizimni sinab ko‘ring."
+  },
+  "m_5f0e229001bc": {
+    "message": "Model hali o‘rnatilmagan. Uni o‘rnatish uchun shu tugmani bosing."
+  },
+  "m_c8b65f98ec3c": {
+    "message": "Model to‘liq yuklanmadi. Qayta o‘rnatib ko‘ring."
+  },
+  "m_26653d988d62": {
+    "message": "Model va litsenziya"
+  },
+  "m_78b1933c280f": {
+    "message": "Model va litsenziya ↗"
+  },
+  "m_a9cc53739614": {
+    "message": "Model o‘chirildi. Boshqasini o‘rnatishingiz mumkin; o‘qish joyingiz saqlandi."
+  },
+  "m_860bccd57ec2": {
+    "message": "Model o‘rnatildi. Tinglashga tayyor."
+  },
+  "m_a2f18f463e58": {
+    "message": "Ovoz yoki NLLBni o‘chirib, boshqa model o‘rnating. Model ishlatilayotgan bo‘lsa, o‘qish joriy joyida pauzaga qo‘yiladi."
+  },
+  "m_7e1cf42d09d6": {
+    "message": "Mening modellarim"
+  },
+  "m_8e659811b876": {
+    "message": "Sizning tilingizda."
+  },
+  "m_c52892896143": {
+    "message": "Qaysi tilga tarjima qilib o‘qilsin"
+  },
+  "m_7c68889f13eb": {
+    "message": "Pauzada"
+  },
+  "m_23c95a54b102": {
+    "message": "Bu varaqda faol o‘qish mavjud emas."
+  },
+  "m_4c48067bfa08": {
+    "message": "O‘qishni boshlash uchun xatboshini bosing. Bekor qilish uchun Escape bosing."
+  },
+  "m_30b35c364ed9": {
+    "message": "O‘qishni boshlash uchun PDFdagi satrni bosing"
+  },
+  "m_ff2241e6b43c": {
+    "message": "PDFdagi satrni bossangiz, o‘qish shu joydan boshlanib, keyingi sahifalarda davom etadi. Qizil — hozir o‘qilayotgan, yashil — o‘qilgan joy."
+  },
+  "m_1caeeeb6b157": {
+    "message": "Shu joydan o‘qish uchun satrni bosing"
+  },
+  "m_985b5e0f2ccf": {
+    "message": "Sozlamalar"
+  },
+  "m_856c9542f0c7": {
+    "message": "Ovoz sozlamalari"
+  },
+  "m_4b0980d90355": {
+    "message": "Ovoz sozlamalari →"
+  },
+  "m_b606f3bf01ac": {
+    "message": "Tarjima sozlamalari →"
+  },
+  "m_a20e867d6e00": {
+    "message": "O‘qishni boshlash"
+  },
+  "m_caefb66cee30": {
+    "message": "Shu joydan o‘qish"
+  },
+  "m_ac3427a9398f": {
+    "message": "Belgilangan joydan boshlab, o‘qishni davom ettiramiz."
+  },
+  "m_d6aeffc19db6": {
+    "message": "Matn topilmadi. Xatboshini tanlang yoki matn qatlamiga ega PDF oching."
+  },
+  "m_cf012bce5ad8": {
+    "message": "Mahalliy ovoz tizimi fayllari topilmadi."
+  },
+  "m_422e01f726a9": {
+    "message": "Ovozni ijro etib bo‘lmadi. “Davom ettirish”ni bosing."
+  },
+  "m_a102af4f8fb2": {
+    "message": "Mahalliy modelni ishga tushirib bo‘lmadi."
+  },
+  "m_889ab68f5e7b": {
+    "message": "Ovoz sozlamalarini yuklab bo‘lmadi. Internetni tekshiring."
+  },
+  "m_ecfc3938dd09": {
+    "message": "Tarjimani yuklab bo‘lmadi. Internetni tekshirib, yuklashni davom ettirish uchun “Davom ettirish”ni bosing."
+  },
+  "m_4c8d5011457f": {
+    "message": "Ovozni boshlab bo‘lmadi. “Davom ettirish”ni bosing."
+  },
+  "m_b40377661cd8": {
+    "message": "Mahalliy model ishga tushmadi. Boshqa tizimni tanlab, qayta urinib ko‘ring."
+  },
+  "m_64cc92325472": {
+    "message": "PDFni ochib bo‘lmadi."
+  },
+  "m_ff3cad1d931c": {
+    "message": "Bu ovoz uchun matnni tayyorlab bo‘lmadi."
+  },
+  "m_56d210c6bc2c": {
+    "message": "PDF sahifasini ko‘rsatib bo‘lmadi: "
+  },
+  "m_704f2bab00b3": {
+    "message": "Matnni olib bo‘lmadi."
+  },
+  "m_5438ff77e650": {
+    "message": "Ovozni yuklab bo‘lmadi. Qayta o‘rnatib ko‘ring."
+  },
+  "m_157fabbedde5": {
+    "message": "Modelni yuklab bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring."
+  },
+  "m_521d71c7c35c": {
+    "message": "Faylni saqlab bo‘lmadi."
+  },
+  "m_fcde972a22a6": {
+    "message": "PDFni o‘chirib bo‘lmadi: "
+  },
+  "m_bd55c9af6227": {
+    "message": "Faylni o‘chirib bo‘lmadi."
+  },
+  "m_d8131ea164f1": {
+    "message": "Ovozni o‘rnatib bo‘lmadi"
+  },
+  "m_5fc48f89d125": {
+    "message": "Model uchun joy yetarli emas. “Mening modellarim” bo‘limidan keraksiz modellarni o‘chirib, qayta urinib ko‘ring."
+  },
+  "m_e69690d4e9c4": {
+    "message": "Tarjima uchun joy yetarli emas. Qurilmada joy bo‘shatib, “Davom ettirish”ni bosing."
+  },
+  "m_4b0a7286e0a2": {
+    "message": "Bu amal mavjud emas."
+  },
+  "m_88d0bf1d2e56": {
+    "message": "Tugallanmagan yuklash"
+  },
+  "m_1f0c319c9017": {
+    "message": "Noma’lum Reader buyrug‘i."
+  },
+  "m_79445741c080": {
+    "message": "Mahalliy tizimning noma’lum buyrug‘i."
+  },
+  "m_110ba054c61c": {
+    "message": "Pleyerning noma’lum buyrug‘i."
+  },
+  "m_2e9e918accd8": {
+    "message": "Noma’lum model."
+  },
+  "m_ef07639fd6e4": {
+    "message": "Noma’lum Piper ovozi."
+  },
+  "m_5f462575f94e": {
+    "message": "Noma’lum ovoz."
+  },
+  "m_0200b5ee714c": {
+    "message": "Noma’lum tarjima tizimi."
+  },
+  "m_22041e61781d": {
+    "message": "Hali neyron modellar o‘rnatilmagan."
+  },
+  "m_059779cf210c": {
+    "message": "Ovoz modeli yaroqsiz."
+  },
+  "m_ffc63c2e857a": {
+    "message": "Bir nechta tizim."
+  },
+  "m_56f18b2b8c41": {
+    "message": "Sahifa raqami"
+  },
+  "m_2ad7c79dab38": {
+    "message": "Sozlash kerak"
+  },
+  "m_163a016f3df7": {
+    "message": "Ro‘yxatni yangilash"
+  },
+  "m_d5ad3f7d781c": {
+    "message": "Reader sozlamalarida bu tillar juftligi uchun tarjimani bir marta o‘rnating."
+  },
+  "m_2a5a360bba66": {
+    "message": "Ovozli o‘qish"
+  },
+  "m_372da9a46a5e": {
+    "message": "Ovoz tavsifi va litsenziyasi ↗"
+  },
+  "m_ef8f09e7240d": {
+    "message": "Avtomatik aniqlash"
+  },
+  "m_3d7ec132c800": {
+    "message": "Asl matn ko‘z oldingizda"
+  },
+  "m_59ee7c278e1c": {
+    "message": "Boshqa tilda tinglaganingizda ham asl matn belgilanadi"
+  },
+  "m_3396400da0c4": {
+    "message": "To‘xtatish"
+  },
+  "m_6274094c360e": {
+    "message": "O‘qishni to‘xtatish"
+  },
+  "m_ca5c329ae4b7": {
+    "message": "PDF oching"
+  },
+  "m_fe439768faf4": {
+    "message": "Readerni qayta oching."
+  },
+  "m_2f0392b952d0": {
+    "message": "O‘qishni davom ettirish uchun boshqa hujjat oching."
+  },
+  "m_98c76d36bab7": {
+    "message": "O‘qish uchun sahifa oching."
+  },
+  "m_9454df6e6704": {
+    "message": "PDF ochilmoqda…"
+  },
+  "m_78c3b899ebec": {
+    "message": "Hujjat ochilmoqda…"
+  },
+  "m_7c8ef82d31bc": {
+    "message": "Sozlamalarni ochish"
+  },
+  "m_f81be4cda3a2": {
+    "message": "PDFdagi havolani ochish"
+  },
+  "m_d60ea58ec4dd": {
+    "message": "Yuklashni bekor qilish"
+  },
+  "m_4ba8a8d87b3e": {
+    "message": "Bekor qilinmoqda…"
+  },
+  "m_ae8e6733b7a8": {
+    "message": "Chrome tarjima paketlarini, operatsion tizimingiz esa tizim ovozlarini boshqaradi."
+  },
+  "m_65530fd463ea": {
+    "message": "Pauza"
+  },
+  "m_03c5275a56c1": {
+    "message": "Pauzada · "
+  },
+  "m_551db15748c6": {
+    "message": "Pauza yoki davom ettirish"
+  },
+  "m_c581c83538fb": {
+    "message": "Tarjima"
+  },
+  "m_8dd5c2287c93": {
+    "message": "Chrome tarjimasi uzildi."
+  },
+  "m_2c74fa1cb6b6": {
+    "message": "NLLB-200 tarjimasi mavjud."
+  },
+  "m_216a7e1ca538": {
+    "message": "Tarjimon tanlandi. Sozlamalar saqlandi."
+  },
+  "m_9edc58e140ee": {
+    "message": "Tarjima bu qurilmada tayyor."
+  },
+  "m_8f91bdc74685": {
+    "message": "Tarjima mavjud emas"
+  },
+  "m_b481185c2c26": {
+    "message": "O‘qish boshlanganda tarjima avtomatik tayyorlanadi."
+  },
+  "m_76b0acfb045a": {
+    "message": "Qurilmangizda tarjima qilinmoqda…"
+  },
+  "m_67bde9bd3562": {
+    "message": "Qurilmada tarjima qilinmoqda…"
+  },
+  "m_f671eddd3624": {
+    "message": "Tarjima qilinmoqda…"
+  },
+  "m_bcd9cc74471b": {
+    "message": "Tarjimon"
+  },
+  "m_1e7aae105708": {
+    "message": "Qaysi tildan tarjima tayyorlansin"
+  },
+  "m_e261fc0388e8": {
+    "message": "Tayyorlanmoqda…"
+  },
+  "m_7d30ea152eb8": {
+    "message": "Sinovdan so‘ng avvalgi o‘qish ayni joyida pauzada qoladi."
+  },
+  "m_7dd0b83e6fa7": {
+    "message": "Oldingi sahifa"
+  },
+  "m_61863073d802": {
+    "message": "Oldingi parcha"
+  },
+  "m_e56db604ca9c": {
+    "message": "O‘qish boshlanganda Reader kerakli modelni o‘zi tayyorlaydi. Bu yerda boshqa tarjimonni tanlash yoki modelni oldindan yuklab olish mumkin. Asl matn o‘zgarmaydi."
+  },
+  "m_9e402cdb0aa5": {
+    "message": "Sinov tugadi. Tanlangan ovoz tayyor."
+  },
+  "m_407c8578359a": {
+    "message": "Ovoz sinovi pauzada."
+  },
+  "m_7023ee96a657": {
+    "message": "Ovozni sinash"
+  },
+  "m_0eeca8957ccb": {
+    "message": "Tarjima tillarini tekshiring yoki o‘qishni qayta boshlang."
+  },
+  "m_1a037971dd3f": {
+    "message": "Bu tillar juftligi uchun Chrome tarjimasini tekshiring."
+  },
+  "m_9275ddfddfb0": {
+    "message": "O‘qish jarayoni"
+  },
+  "m_a42aee58d60a": {
+    "message": "Davom ettirish"
+  },
+  "m_0f20d47ee6ae": {
+    "message": "O‘qishni davom ettirish"
+  },
+  "m_1619e2c39e24": {
+    "message": "O‘qildi"
+  },
+  "m_3eb99c3ef061": {
+    "message": "O‘qish rejimi"
+  },
+  "m_7be01ab8558c": {
+    "message": "Ovoz tizimi topilmadi. Kengaytmani qayta yig‘ing."
+  },
+  "m_6da140fdd4be": {
+    "message": "Ruscha"
+  },
+  "m_affa90c082f9": {
+    "message": "Sayt yoki PDF."
+  },
+  "m_f7bb6634cf17": {
+    "message": "Hozir o‘qilmoqda"
+  },
+  "m_9b2f38ba7d99": {
+    "message": "Tizim ovozlari"
+  },
+  "m_c878fa08926b": {
+    "message": "Tizim ovozi"
+  },
+  "m_21ea528ea889": {
+    "message": "Tizim ovozi · tabiiy ovoz o‘rnatilgan"
+  },
+  "m_a87e7c46e7de": {
+    "message": "Tizim ovozi · tabiiy ovoz o‘rnatilgan"
+  },
+  "m_6a9c4df7eeee": {
+    "message": "Tizim ovozi · yaxshilash mumkin"
+  },
+  "m_b061c0ba1455": {
+    "message": "Tizim ovozi · tabiiy ovozni o‘rnatish mumkin"
+  },
+  "m_84a6b3e50630": {
+    "message": "Qurilmaning tizim ovozi"
+  },
+  "m_70e98e32147c": {
+    "message": "Tezlik"
+  },
+  "m_75072f638ed5": {
+    "message": "Keyingi sahifa"
+  },
+  "m_0caaa208e852": {
+    "message": "Keyingi parcha"
+  },
+  "m_ac1518968f15": {
+    "message": "Tinglang"
+  },
+  "m_d3090364e06d": {
+    "message": "Model tavsifiga qarang"
+  },
+  "m_ebaec5f90fcb": {
+    "message": "Avval sahifadagi matnni belgilang yoki uni quyiga joylang."
+  },
+  "m_183046ef4b45": {
+    "message": "Avval “Tabiiy ovozni o‘rnatish” orqali tanlangan ovozni yuklab oling."
+  },
+  "m_0316f4df8119": {
+    "message": "Avval o‘qish boshlanadigan joyni tanlang."
+  },
+  "m_df0b083b9636": {
+    "message": "Avval Reader sozlamalarida tanlangan modelni o‘rnating."
+  },
+  "m_d4b798b6b178": {
+    "message": "Avval Reader sozlamalarida modelni o‘rnating."
+  },
+  "m_d3257f0c9ba3": {
+    "message": "Sozlamalarni saqlash"
+  },
+  "m_41006963c76f": {
+    "message": "Sahifa"
+  },
+  "m_964373ea11c1": {
+    "message": "Matn 500 000 belgidan uzun. Kichikroq qismini tanlang."
+  },
+  "m_2e1d65ae33d2": {
+    "message": "Sinov matni"
+  },
+  "m_8dc4c3c6f375": {
+    "message": "O‘qib bo‘lindi"
+  },
+  "m_be99b1361201": {
+    "message": "O‘chirish"
+  },
+  "m_1c6789d896d4": {
+    "message": "O‘chirish "
+  },
+  "m_4edbf1e05fdf": {
+    "message": "PDFni o‘chirish"
+  },
+  "m_bfac1c296627": {
+    "message": "Modellarni faqat Reader sozlamalarida o‘chirish mumkin."
+  },
+  "m_57b223a4eed2": {
+    "message": "Reader sozlamalarida asl matn tilini belgilang: uni avtomatik aniqlab bo‘lmadi."
+  },
+  "m_3c9a8979de9d": {
+    "message": "Belgilangan matn yonidagi tugma yoqilganini belgilang."
+  },
+  "m_c82b18678130": {
+    "message": "Ovoz o‘rnatilmoqda: "
+  },
+  "m_07ba28061a3e": {
+    "message": "Bir nechta ovoz o‘rnating va tarjimonni almashtiring. O‘qish joyingiz va o‘qilgan joylarning belgilari saqlanadi."
+  },
+  "m_478774c53afb": {
+    "message": "Tarjima sozlamalarida NLLB-200 ni o‘rnating."
+  },
+  "m_a19194eabe81": {
+    "message": "O‘rnatish: "
+  },
+  "m_339247b233f7": {
+    "message": "Tanlangan ovozni o‘rnatish"
+  },
+  "m_b914abbecc33": {
+    "message": "Boshqa ovoz o‘rnatish"
+  },
+  "m_c7196a3d3e04": {
+    "message": "Tarjimani o‘rnatish va sozlash"
+  },
+  "m_06e41ff32295": {
+    "message": "O‘rnatilmoqda: "
+  },
+  "m_7d830e3d8134": {
+    "message": "O‘rnatilgan · "
+  },
+  "m_0b29a3640f4c": {
+    "message": "O‘rnatilgan"
+  },
+  "m_c0c943435872": {
+    "message": "Shu qurilmada o‘rnatilgan"
+  },
+  "m_b904ef15e3c8": {
+    "message": "Fayl Reader xotirasidan o‘chirildi"
+  },
+  "m_0cee89447a12": {
+    "message": "O‘qish davom etmoqda"
+  },
+  "extensionDescription": {
+    "message": "Sayt va PDFlarni o‘z tilingizda tinglang. Qurilmadagi tarjima, matnni belgilash va neyron ovozlar. API kaliti kerak emas."
+  },
+  "m_63d5206829a2": {
+    "message": "O‘qing va tushuning"
+  },
+  "m_691b63369959": {
+    "message": "O‘qish tili"
+  },
+  "readShortcut": {
+    "message": "Belgilangan joydan davom etib o‘qish"
+  },
+  "m_620bd0aa3211": {
+    "message": "O‘qish uzildi"
+  },
+  "m_ee657f14e068": {
+    "message": "Bu modelga boshqa ovoz tizimi kerak. MMS, boshqa Piper ovozi yoki tizim ovozini tanlang."
+  },
+  "m_bf6be42d108d": {
+    "message": "Bu til hozircha qo‘llab-quvvatlanmaydi."
+  },
+  "m_5bd57038dbad": {
+    "message": "Til"
+  },
+  "m_9089a73112cc": {
+    "message": "Interfeys tili"
+  },
+  "m_9f98549f2162": {
+    "message": "Tinglash tili"
+  },
+  "m_179e40f749dd": {
+    "message": "Asl matn tili"
+  },
+  "m_6c78ebb77326": {
+    "message": "Til, ovoz va tarjimon sozlamalari saqlandi."
+  },
+  "m_19e4bb1a50f2": {
+    "message": "Tillar"
+  },
+  "m_af597171e85f": {
+    "message": "Tillar bir xil — tarjima kerak emas."
+  },
+  "m_a861092dcf47": {
+    "message": "yoqilgan"
+  },
+  "m_36735a542b8b": {
+    "message": "o‘chirilgan"
+  },
+  "m_63a1ab3785cc": {
+    "message": "yuqori sifat"
+  },
+  "m_535100d73846": {
+    "message": "ixcham"
+  },
+  "m_25bc8a568284": {
+    "message": "yengil"
+  },
+  "m_8d856c6854a3": {
+    "message": "o‘z tilingizda."
+  },
+  "m_714da2192781": {
+    "message": "tarjima"
+  },
+  "m_e183d0132816": {
+    "message": "Chrome tarjimasi"
+  },
+  "m_55e4a0b75667": {
+    "message": "o‘qildi"
+  },
+  "m_6b0b95af97b6": {
+    "message": "shu qurilmadan"
+  },
+  "m_5a4f343d67ed": {
+    "message": "standart"
+  },
+  "m_4b458cd60466": {
+    "message": "variantni tanlang."
+  },
+  "m_9568efa27561": {
+    "message": "↑ Boshqa PDF"
+  },
+  "m_e4d9fbb863ea": {
+    "message": "↑ PDF yuklash"
+  },
+  "m_1a28a8c5f52a": {
+    "message": "↓ O‘rnatish"
+  },
+  "m_166e625edc57": {
+    "message": "↓ NLLB-200 ni o‘rnatish · {p0}"
+  },
+  "m_159f6c135a67": {
+    "message": "↓ {p0} o‘rnatish · {p1}"
+  },
+  "m_b14130869a86": {
+    "message": "↓ O‘rnatish · "
+  },
+  "m_8dd757776943": {
+    "message": "↓ Ovozni o‘rnatish va sozlash"
+  },
+  "m_bc43f3e5cf34": {
+    "message": "↓ Chrome tarjimasini o‘rnatish va sozlash"
+  },
+  "m_99b6ba8797ad": {
+    "message": "⌖ Tanlangan joydan o‘qish"
+  },
+  "m_66c939121bd0": {
+    "message": "▶ Tanlangan ovozni tinglash"
+  },
+  "m_567f7a00d1ff": {
+    "message": "▶ O‘qish"
+  },
+  "m_0cc4fdbd847b": {
+    "message": "✓ Tabiiy ovoz o‘rnatildi"
+  },
+  "m_0a4eb595b051": {
+    "message": "✓ Shu ovozdan foydalanish"
+  },
+  "m_5f5eb55df119": {
+    "message": "✓ Shu tarjimondan foydalanish"
+  },
+  "m_b965372b6056": {
+    "message": "✓ Shu qurilmada o‘rnatilgan"
+  },
+  "language_din": {
+    "message": "Janubi-g‘arbiy dinka"
+  },
+  "language_dyu": {
+    "message": "Dyula"
+  },
+  "language_kg": {
+    "message": "Kongo"
+  },
+  "language_crh": {
+    "message": "Qrim-tatar"
+  },
+  "language_luo": {
+    "message": "Luo (Keniya va Tanzaniya)"
+  },
+  "language_quy": {
+    "message": "Ayakucho kechua"
+  },
+  "language_bjn": {
+    "message": "Banjar"
+  },
+  "language_hne": {
+    "message": "Chxattisgarx"
+  },
+  "language_cjk": {
+    "message": "Chokve"
+  },
+  "language_arz": {
+    "message": "Misr arabchasi"
+  },
+  "language_kbp": {
+    "message": "Kabiye"
+  },
+  "language_ltg": {
+    "message": "Latgal"
+  },
+  "language_acm": {
+    "message": "Mesopotamiya arabchasi"
+  },
+  "language_ary": {
+    "message": "Marokash arabchasi"
+  },
+  "language_fuv": {
+    "message": "Nigeriya fulfulde"
+  },
+  "language_apc": {
+    "message": "Shimoliy levant arabchasi"
+  },
+  "language_azb": {
+    "message": "Janubiy ozarbayjoncha"
+  },
+  "language_ajp": {
+    "message": "Janubiy levant arabchasi"
+  },
+  "language_pbt": {
+    "message": "Janubiy pushtu"
+  },
+  "language_acq": {
+    "message": "Taiz-Aden arabchasi"
+  },
+  "language_taq": {
+    "message": "Tamashek"
+  },
+  "language_aeb": {
+    "message": "Tunis arabchasi"
+  },
+  "language_twi": {
+    "message": "Tvi"
+  },
+  "script_Latn": {
+    "message": "lotin yozuvi"
+  },
+  "script_Arab": {
+    "message": "arab yozuvi"
+  },
+  "script_Tfng": {
+    "message": "tifinag yozuvi"
+  },
+  "script_Deva": {
+    "message": "devanagari yozuvi"
+  },
+  "script_Cyrl": {
+    "message": "kirill yozuvi"
+  },
+  "script_Hans": {
+    "message": "soddalashtirilgan yozuv"
+  },
+  "script_Hant": {
+    "message": "an’anaviy yozuv"
+  },
+  "errorGeneric": {
+    "message": "Amalni bajarib bo‘lmadi. Qayta urinib ko‘ring."
+  },
+  "errorNetwork": {
+    "message": "Internetga ulanishni tekshirib, qayta urinib ko‘ring."
+  },
+  "errorStorage": {
+    "message": "Qurilmada joy yetarli emas. Joy bo‘shatib, qayta urinib ko‘ring."
+  },
+  "errorPermission": {
+    "message": "Chrome bu amalga ruxsat bermadi. Kengaytma ruxsatlarini tekshiring."
+  },
+  "errorPdfPassword": {
+    "message": "Bu PDF parol bilan himoyalangan. Shifrlanmagan nusxasini oching."
+  },
+  "errorPdfFormat": {
+    "message": "PDF buzilgan yoki uning formati qo‘llab-quvvatlanmaydi."
+  },
+  "offscreenReason": {
+    "message": "Qurilmada ovoz yaratish va kengaytma oynasini ochiq tutmasdan ijro etish."
+  },
+  "selectionSwitchHelp": {
+    "message": "Yoqsangiz, saytda belgilangan matn yonida “O‘qish” tugmasi paydo bo‘ladi."
+  },
+  "selectionSwitchLabel": {
+    "message": "Belgilangan matn yonida “O‘qish” tugmasini ko‘rsatish"
+  }
+}

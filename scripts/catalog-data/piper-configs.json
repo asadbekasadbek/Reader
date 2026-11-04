@@ -1,0 +1,1248 @@
+{
+  "ar_JO-kareem-low": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ar"
+    },
+    "num_speakers": 1
+  },
+  "ar_JO-kareem-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ar"
+    },
+    "num_speakers": 1
+  },
+  "bg_BG-dimitar-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "bg"
+    },
+    "num_speakers": 1
+  },
+  "bn_BD-google-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "bn"
+    },
+    "num_speakers": 16
+  },
+  "ca_ES-upc_ona-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ca"
+    },
+    "num_speakers": 1
+  },
+  "ca_ES-upc_ona-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "ca"
+    },
+    "num_speakers": 1
+  },
+  "ca_ES-upc_pau-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "ca"
+    },
+    "num_speakers": 1
+  },
+  "cs_CZ-jirka-low": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "cs"
+    },
+    "num_speakers": 1
+  },
+  "cs_CZ-jirka-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "cs"
+    },
+    "num_speakers": 1
+  },
+  "cs_CZ-kasandra-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "cs"
+    },
+    "num_speakers": 1
+  },
+  "cy_GB-bu_tts-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "cy"
+    },
+    "num_speakers": 7
+  },
+  "cy_GB-gwryw_gogleddol-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "cy"
+    },
+    "num_speakers": 1
+  },
+  "da_DK-talesyntese-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "da"
+    },
+    "num_speakers": 1
+  },
+  "de_DE-eva_k-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "de"
+    },
+    "num_speakers": 1
+  },
+  "de_DE-karlsson-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "de"
+    },
+    "num_speakers": 1
+  },
+  "de_DE-kerstin-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "de"
+    },
+    "num_speakers": 1
+  },
+  "de_DE-mls-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "de"
+    },
+    "num_speakers": 236
+  },
+  "de_DE-pavoque-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "de"
+    },
+    "num_speakers": 1
+  },
+  "de_DE-ramona-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "de"
+    },
+    "num_speakers": 1
+  },
+  "de_DE-thorsten-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "de"
+    },
+    "num_speakers": 1
+  },
+  "de_DE-thorsten-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "de"
+    },
+    "num_speakers": 1
+  },
+  "de_DE-thorsten-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "de"
+    },
+    "num_speakers": 1
+  },
+  "de_DE-thorsten_emotional-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "de"
+    },
+    "num_speakers": 8
+  },
+  "el_GR-joy-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "el"
+    },
+    "num_speakers": 1
+  },
+  "el_GR-rapunzelina-low": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "el"
+    },
+    "num_speakers": 1
+  },
+  "el_GR-rapunzelina-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "el"
+    },
+    "num_speakers": 1
+  },
+  "en_GB-alan-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "en-gb-x-rp"
+    },
+    "num_speakers": 1
+  },
+  "en_GB-alan-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-gb-x-rp"
+    },
+    "num_speakers": 1
+  },
+  "en_GB-alba-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-gb-x-rp"
+    },
+    "num_speakers": 1
+  },
+  "en_GB-aru-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-gb-x-rp"
+    },
+    "num_speakers": 12
+  },
+  "en_GB-cori-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en"
+    },
+    "num_speakers": 1
+  },
+  "en_GB-cori-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en"
+    },
+    "num_speakers": 1
+  },
+  "en_GB-jenny_dioco-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-gb-x-rp"
+    },
+    "num_speakers": 1
+  },
+  "en_GB-northern_english_male-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-gb-x-rp"
+    },
+    "num_speakers": 1
+  },
+  "en_GB-semaine-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-gb-x-rp"
+    },
+    "num_speakers": 4
+  },
+  "en_GB-southern_english_female-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "en-gb-x-rp"
+    },
+    "num_speakers": 1
+  },
+  "en_GB-vctk-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-gb-x-rp"
+    },
+    "num_speakers": 109
+  },
+  "en_US-amy-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-amy-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-arctic-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 18
+  },
+  "en_US-bryce-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en"
+    },
+    "num_speakers": 1
+  },
+  "en_US-danny-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-hfc_female-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-hfc_male-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-joe-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-john-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en"
+    },
+    "num_speakers": 1
+  },
+  "en_US-kathleen-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-kristin-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en"
+    },
+    "num_speakers": 1
+  },
+  "en_US-kusal-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-l2arctic-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 24
+  },
+  "en_US-lessac-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-lessac-low": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-lessac-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-libritts-high": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 904
+  },
+  "en_US-libritts_r-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 904
+  },
+  "en_US-ljspeech-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en"
+    },
+    "num_speakers": 1
+  },
+  "en_US-ljspeech-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en"
+    },
+    "num_speakers": 1
+  },
+  "en_US-mike-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-norman-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en"
+    },
+    "num_speakers": 1
+  },
+  "en_US-reza_ibrahim-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-ryan-high": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-ryan-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-ryan-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "en_US-sam-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "en-us"
+    },
+    "num_speakers": 1
+  },
+  "es_AR-daniela-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "es-419"
+    },
+    "num_speakers": 1
+  },
+  "es_ES-carlfm-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "es"
+    },
+    "num_speakers": 1
+  },
+  "es_ES-davefx-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "es"
+    },
+    "num_speakers": 1
+  },
+  "es_ES-mls_10246-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "es"
+    },
+    "num_speakers": 1
+  },
+  "es_ES-mls_9972-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "es"
+    },
+    "num_speakers": 1
+  },
+  "es_ES-sharvard-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "es"
+    },
+    "num_speakers": 2
+  },
+  "es_MX-ald-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "es-419"
+    },
+    "num_speakers": 1
+  },
+  "es_MX-ald-x_low": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "es-419"
+    },
+    "num_speakers": 1
+  },
+  "es_MX-claude-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "es-419"
+    },
+    "num_speakers": 1
+  },
+  "et_EE-news-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "et"
+    },
+    "num_speakers": 4
+  },
+  "eu_ES-antton-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "eu"
+    },
+    "num_speakers": 1
+  },
+  "eu_ES-maider-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "eu"
+    },
+    "num_speakers": 1
+  },
+  "fa_IR-amir-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "fa"
+    },
+    "num_speakers": 1
+  },
+  "fa_IR-ganji-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "fa"
+    },
+    "num_speakers": 1
+  },
+  "fa_IR-ganji_adabi-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "fa"
+    },
+    "num_speakers": 1
+  },
+  "fa_IR-gyro-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "fa"
+    },
+    "num_speakers": 1
+  },
+  "fa_IR-reza_ibrahim-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "fa"
+    },
+    "num_speakers": 1
+  },
+  "fi_FI-harri-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "fi"
+    },
+    "num_speakers": 1
+  },
+  "fi_FI-harri-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "fi"
+    },
+    "num_speakers": 1
+  },
+  "fr_FR-gilles-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "fr"
+    },
+    "num_speakers": 1
+  },
+  "fr_FR-mls-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "fr"
+    },
+    "num_speakers": 125
+  },
+  "fr_FR-mls_1840-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "fr"
+    },
+    "num_speakers": 1
+  },
+  "fr_FR-siwis-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "fr"
+    },
+    "num_speakers": 1
+  },
+  "fr_FR-siwis-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "fr"
+    },
+    "num_speakers": 1
+  },
+  "fr_FR-tom-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "fr"
+    },
+    "num_speakers": 1
+  },
+  "fr_FR-upmc-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "fr"
+    },
+    "num_speakers": 2
+  },
+  "he_IL-saspeech-medium": {
+    "phoneme_type": "hebrew",
+    "espeak": {
+      "voice": "he"
+    },
+    "num_speakers": 1
+  },
+  "hi_IN-pratham-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "hi"
+    },
+    "num_speakers": 1
+  },
+  "hi_IN-priyamvada-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "hi"
+    },
+    "num_speakers": 1
+  },
+  "hi_IN-rohan-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "hi"
+    },
+    "num_speakers": 1
+  },
+  "hu_HU-anna-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "hu"
+    },
+    "num_speakers": 1
+  },
+  "hu_HU-berta-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "hu"
+    },
+    "num_speakers": 1
+  },
+  "hu_HU-imre-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "hu"
+    },
+    "num_speakers": 1
+  },
+  "hy_AM-gor-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "hy"
+    },
+    "num_speakers": 1
+  },
+  "id_ID-news_tts-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "id"
+    },
+    "num_speakers": 1
+  },
+  "is_IS-bui-medium": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "is"
+    },
+    "num_speakers": 1
+  },
+  "is_IS-salka-medium": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "is"
+    },
+    "num_speakers": 1
+  },
+  "is_IS-steinn-medium": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "is"
+    },
+    "num_speakers": 1
+  },
+  "is_IS-ugla-medium": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "is"
+    },
+    "num_speakers": 1
+  },
+  "it_IT-paola-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "it"
+    },
+    "num_speakers": 1
+  },
+  "it_IT-riccardo-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "it"
+    },
+    "num_speakers": 1
+  },
+  "it_IT-serena-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "it"
+    },
+    "num_speakers": 1
+  },
+  "it_IT-serena-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "it"
+    },
+    "num_speakers": 1
+  },
+  "ja_JP-hi_fi_captain-medium": {
+    "phoneme_type": "japanese",
+    "espeak": {
+      "voice": "ja"
+    },
+    "num_speakers": 2
+  },
+  "ka_GE-natia-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ka"
+    },
+    "num_speakers": 1
+  },
+  "kk_KZ-iseke-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "kk"
+    },
+    "num_speakers": 1
+  },
+  "kk_KZ-issai-high": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "kk"
+    },
+    "num_speakers": 6
+  },
+  "kk_KZ-raya-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "kk"
+    },
+    "num_speakers": 1
+  },
+  "ko_KR-kss-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ko"
+    },
+    "num_speakers": 1
+  },
+  "ku_TR-berfin_renas-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ku"
+    },
+    "num_speakers": 2
+  },
+  "lb_LU-marylux-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "lb"
+    },
+    "num_speakers": 1
+  },
+  "lt_LT-ingute-medium": {
+    "phoneme_type": "lithuanian",
+    "espeak": {
+      "voice": "lt"
+    },
+    "num_speakers": 1
+  },
+  "lt_LT-reginute1-medium": {
+    "phoneme_type": "lithuanian",
+    "espeak": {
+      "voice": "lt"
+    },
+    "num_speakers": 1
+  },
+  "lv_LV-aivars-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "lv"
+    },
+    "num_speakers": 1
+  },
+  "ml_IN-arjun-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ml"
+    },
+    "num_speakers": 1
+  },
+  "ml_IN-meera-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ml"
+    },
+    "num_speakers": 1
+  },
+  "mr_IN-google-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "mr"
+    },
+    "num_speakers": 9
+  },
+  "ne_NP-chitwan-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ne"
+    },
+    "num_speakers": 1
+  },
+  "ne_NP-google-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ne"
+    },
+    "num_speakers": 18
+  },
+  "ne_NP-google-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "ne"
+    },
+    "num_speakers": 18
+  },
+  "nl_BE-nathalie-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "nl"
+    },
+    "num_speakers": 1
+  },
+  "nl_BE-nathalie-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "nl"
+    },
+    "num_speakers": 1
+  },
+  "nl_BE-rdh-medium": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "nl"
+    },
+    "num_speakers": 1
+  },
+  "nl_BE-rdh-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "nl"
+    },
+    "num_speakers": 1
+  },
+  "nl_NL-alex-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "nl"
+    },
+    "num_speakers": 1
+  },
+  "nl_NL-mls-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "nl"
+    },
+    "num_speakers": 52
+  },
+  "nl_NL-mls_5809-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "nl"
+    },
+    "num_speakers": 1
+  },
+  "nl_NL-mls_7432-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "nl"
+    },
+    "num_speakers": 1
+  },
+  "nl_NL-pim-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "nl"
+    },
+    "num_speakers": 1
+  },
+  "nl_NL-ronnie-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "nl"
+    },
+    "num_speakers": 1
+  },
+  "no_NO-nvcc-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "nb"
+    },
+    "num_speakers": 10
+  },
+  "no_NO-talesyntese-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "nb"
+    },
+    "num_speakers": 1
+  },
+  "pl_PL-bass-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "pl"
+    },
+    "num_speakers": 1
+  },
+  "pl_PL-darkman-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "pl"
+    },
+    "num_speakers": 1
+  },
+  "pl_PL-gosia-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "pl"
+    },
+    "num_speakers": 1
+  },
+  "pl_PL-mc_speech-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "pl"
+    },
+    "num_speakers": 1
+  },
+  "pl_PL-mls_6892-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "pl"
+    },
+    "num_speakers": 1
+  },
+  "pt_BR-cadu-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "pt-br"
+    },
+    "num_speakers": 1
+  },
+  "pt_BR-edresson-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "pt-br"
+    },
+    "num_speakers": 1
+  },
+  "pt_BR-faber-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "pt-br"
+    },
+    "num_speakers": 1
+  },
+  "pt_BR-jeff-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "pt-br"
+    },
+    "num_speakers": 1
+  },
+  "pt_PT-tugão-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "pt"
+    },
+    "num_speakers": 1
+  },
+  "ro_RO-mihai-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ro"
+    },
+    "num_speakers": 1
+  },
+  "ru_RU-denis-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ru"
+    },
+    "num_speakers": 1
+  },
+  "ru_RU-dmitri-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ru"
+    },
+    "num_speakers": 1
+  },
+  "ru_RU-irina-medium": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "ru"
+    },
+    "num_speakers": 1
+  },
+  "ru_RU-ruslan-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ru"
+    },
+    "num_speakers": 1
+  },
+  "sk_SK-lili-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "sk"
+    },
+    "num_speakers": 1
+  },
+  "sl_SI-artur-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "sl"
+    },
+    "num_speakers": 1
+  },
+  "sq_AL-edon-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "sq"
+    },
+    "num_speakers": 1
+  },
+  "sr_RS-serbski_institut-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "sr"
+    },
+    "num_speakers": 2
+  },
+  "sv_SE-alma-medium": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "sv"
+    },
+    "num_speakers": 1
+  },
+  "sv_SE-lisa-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "sv"
+    },
+    "num_speakers": 1
+  },
+  "sv_SE-nst-medium": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "sv"
+    },
+    "num_speakers": 1
+  },
+  "sw_CD-lanfrica-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "sw"
+    },
+    "num_speakers": 1
+  },
+  "te_IN-maya-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "te"
+    },
+    "num_speakers": 1
+  },
+  "te_IN-padmavathi-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "te"
+    },
+    "num_speakers": 1
+  },
+  "te_IN-venkatesh-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "te"
+    },
+    "num_speakers": 1
+  },
+  "th_TH-tsync2-medium": {
+    "phoneme_type": "thai",
+    "espeak": {
+      "voice": "th"
+    },
+    "num_speakers": 1
+  },
+  "tr_TR-dfki-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "tr"
+    },
+    "num_speakers": 1
+  },
+  "uk_UA-lada-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "uk"
+    },
+    "num_speakers": 1
+  },
+  "uk_UA-mykyta-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "uk"
+    },
+    "num_speakers": 1
+  },
+  "uk_UA-oleksa-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "uk"
+    },
+    "num_speakers": 1
+  },
+  "uk_UA-tetiana-high": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "uk"
+    },
+    "num_speakers": 1
+  },
+  "uk_UA-ukrainian_tts-medium": {
+    "phoneme_type": "text",
+    "espeak": {
+      "voice": "uk"
+    },
+    "num_speakers": 3
+  },
+  "ur_PK-aegis_female-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ur"
+    },
+    "num_speakers": 1
+  },
+  "ur_PK-fasih-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "ur"
+    },
+    "num_speakers": 1
+  },
+  "vi_VN-25hours_single-low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "vi"
+    },
+    "num_speakers": 1
+  },
+  "vi_VN-vais1000-medium": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "vi"
+    },
+    "num_speakers": 1
+  },
+  "vi_VN-vivos-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "vi"
+    },
+    "num_speakers": 65
+  },
+  "zh_CN-chaowen-medium": {
+    "phoneme_type": "pinyin",
+    "espeak": {
+      "voice": "zh"
+    },
+    "num_speakers": 1
+  },
+  "zh_CN-huayan-medium": {
+    "phoneme_type": "espeak",
+    "espeak": {
+      "voice": "cmn"
+    },
+    "num_speakers": 1
+  },
+  "zh_CN-huayan-x_low": {
+    "phoneme_type": null,
+    "espeak": {
+      "voice": "cmn"
+    },
+    "num_speakers": 1
+  },
+  "zh_CN-xiao_ya-medium": {
+    "phoneme_type": "pinyin",
+    "espeak": {
+      "voice": "zh"
+    },
+    "num_speakers": 1
+  }
+}

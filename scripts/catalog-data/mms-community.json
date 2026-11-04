@@ -1,0 +1,44 @@
+[
+  {
+    "id": "mms-uzn",
+    "repo": "davron112/mms-tts-uzb-cyrl-onnx",
+    "revision": "6c407c05fa87c2e2783acf684227cec4966c63fd",
+    "iso3": "uzn",
+    "name": "MMS · Oʻzbek",
+    "dtype": "fp32",
+    "transliterate": "uz-cyrl",
+    "community": true,
+    "card": "https://huggingface.co/facebook/mms-tts-uzb-script_cyrillic",
+    "license": "cc-by-nc-4.0",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1630
+      },
+      {
+        "path": "onnx/model.onnx",
+        "size": 114291987
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 47
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 1466
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 696
+      },
+      {
+        "path": "vocab.json",
+        "size": 526
+      }
+    ]
+  }
+]

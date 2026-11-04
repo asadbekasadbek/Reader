@@ -1,0 +1,434 @@
+[
+  {
+    "repo": "Xenova/mms-tts-eng",
+    "revision": "3f8955a2adbd6487ce57420620d4916de22b9dac",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38361643
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 47
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 2107
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 623
+      },
+      {
+        "path": "vocab.json",
+        "size": 413
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-rus",
+    "revision": "4eae20fc9e3442ec4ad1254d7f703a8cbbbab692",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38362796
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 48
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 2564
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 652
+      },
+      {
+        "path": "vocab.json",
+        "size": 511
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-hin",
+    "revision": "3fc18cc9d5ce10023fb0d22e8339e318fdcae9d9",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38368171
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 49
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 3460
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 654
+      },
+      {
+        "path": "vocab.json",
+        "size": 907
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-yor",
+    "revision": "f6e0fa5aa1e68fb3537e1e2cd2dc5a34b64717a8",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38362603
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 47
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 2387
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 650
+      },
+      {
+        "path": "vocab.json",
+        "size": 488
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-spa",
+    "revision": "03f05a694412894ff930e9418fa05f52d66d6ad3",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38362987
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 47
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 2329
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 650
+      },
+      {
+        "path": "vocab.json",
+        "size": 497
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-fra",
+    "revision": "c7aa283bf5b599d3c804e4accab07f6394a2b4ae",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38362795
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 48
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 2384
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 652
+      },
+      {
+        "path": "vocab.json",
+        "size": 493
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-ara",
+    "revision": "e9dd80f91dcc6fb96b590806bb15421ec6d381c4",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38361836
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 48
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 2492
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 652
+      },
+      {
+        "path": "vocab.json",
+        "size": 460
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-ron",
+    "revision": "a7a1fedb0fa386e8e7a8067fd9081c19bb04dcfb",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38360875
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 47
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 2256
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 650
+      },
+      {
+        "path": "vocab.json",
+        "size": 374
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-vie",
+    "revision": "7f40ca63bb6072ac57026210f2fea55242511214",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38372589
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 49
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 4036
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 654
+      },
+      {
+        "path": "vocab.json",
+        "size": 1152
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-deu",
+    "revision": "b95ad64a0715453237dc47ed873235a0024b4275",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38362988
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 47
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 2321
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 650
+      },
+      {
+        "path": "vocab.json",
+        "size": 496
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-kor",
+    "revision": "76e23d9c3552b7b29a1074d664e6a1337d3e24ef",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38359148
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 47
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 1811
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 649
+      },
+      {
+        "path": "vocab.json",
+        "size": 268
+      }
+    ],
+    "uroman": true,
+    "license": "cc-by-nc-4.0"
+  },
+  {
+    "repo": "Xenova/mms-tts-por",
+    "revision": "0b60fe3ec9126a6b6158afac517198d756e55b87",
+    "files": [
+      {
+        "path": "added_tokens.json",
+        "size": 18
+      },
+      {
+        "path": "config.json",
+        "size": 1656
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 38362603
+      },
+      {
+        "path": "special_tokens_map.json",
+        "size": 48
+      },
+      {
+        "path": "tokenizer.json",
+        "size": 2342
+      },
+      {
+        "path": "tokenizer_config.json",
+        "size": 652
+      },
+      {
+        "path": "vocab.json",
+        "size": 480
+      }
+    ],
+    "uroman": false,
+    "license": "cc-by-nc-4.0"
+  }
+]

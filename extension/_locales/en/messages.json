@@ -1,0 +1,1040 @@
+{
+  "m_0530a584474b": {
+    "message": " Community ONNX conversion."
+  },
+  "m_4502ffe211d8": {
+    "message": " · online"
+  },
+  "m_74656487c7a8": {
+    "message": " · installed"
+  },
+  "m_883817f1999f": {
+    "message": " MB"
+  },
+  "m_4648c971f152": {
+    "message": " language variants"
+  },
+  "m_fa056efb447b": {
+    "message": " MMS models"
+  },
+  "m_a8d17e5b14a2": {
+    "message": " Piper models"
+  },
+  "m_67aa4188512a": {
+    "message": "Chrome · fast local translation"
+  },
+  "m_53a06ed43e33": {
+    "message": "Chrome blocks access to this page. For PDFs, use “Upload PDF” in Reader."
+  },
+  "m_1092d9d864dd": {
+    "message": "Chrome does not support or cannot start translation for {p0}."
+  },
+  "m_b18d7be9deb5": {
+    "message": "Chrome does not support this language pair. Select NLLB-200 as the translator."
+  },
+  "m_c933ca289061": {
+    "message": "Chrome did not grant website access. The selection button remains off."
+  },
+  "m_de1a8042cec9": {
+    "message": "Chrome blocked audio playback. Click “Resume”."
+  },
+  "m_c0dfcd9912f4": {
+    "message": "Chrome will separately request access to regular websites."
+  },
+  "m_118e7db22bcd": {
+    "message": "Chrome determines the language pack size. Translation runs locally."
+  },
+  "m_5f722de98d69": {
+    "message": "MMS · an alternative voice engine"
+  },
+  "m_68d67ecbc651": {
+    "message": "NLLB-200 · more supported languages"
+  },
+  "m_6f3214b22eff": {
+    "message": "NLLB-200 does not support the selected language pair."
+  },
+  "m_4f2a0fd0c393": {
+    "message": "NLLB-200: about 870 MB, for personal noncommercial use. The first launch may take some time."
+  },
+  "m_bdb524b231c8": {
+    "message": "NLLB-200: one model for all supported language pairs · {p0}."
+  },
+  "m_306460460982": {
+    "message": "PDF deleted"
+  },
+  "m_c6036b0bddf9": {
+    "message": "The PDF was deleted, but some resources could not be released: "
+  },
+  "m_04081d40cad9": {
+    "message": "Piper · a wide choice of voices"
+  },
+  "m_c0aa1c0ea792": {
+    "message": "Reader · Start from the selected place"
+  },
+  "m_e5ee9a0d1c71": {
+    "message": "Reader · Read from the selection onward"
+  },
+  "m_04aaaa607978": {
+    "message": "Reader is preparing the voice…"
+  },
+  "actionTitle": {
+    "message": "Reader — read aloud"
+  },
+  "m_1431555e17c3": {
+    "message": "Reader — languages and engines"
+  },
+  "m_f4cc65280e48": {
+    "message": "Reader: read the selected text"
+  },
+  "m_ac09e8d0c553": {
+    "message": "{count} language variants"
+  },
+  "m_7635f02db53b": {
+    "message": "{count} MMS models"
+  },
+  "m_42e9baa6f08a": {
+    "message": "{count} Piper models"
+  },
+  "m_9c7b0e413f36": {
+    "message": "{p0} · {p1}. Keep several models and switch between them.{p2}"
+  },
+  "m_a9eb75649164": {
+    "message": "{p0} · local neural voice"
+  },
+  "m_5ff09e8fba2f": {
+    "message": "{p0} · local neural voice"
+  },
+  "m_136dc1aa9fb1": {
+    "message": "{p0} Select NLLB-200 in translation settings and install the model if needed."
+  },
+  "m_a2958d7d4da0": {
+    "message": "{p0} pages · stored on this device"
+  },
+  "m_8dca2f783130": {
+    "message": "Auto"
+  },
+  "m_353cf589e95b": {
+    "message": "Automatically"
+  },
+  "m_7ad690727629": {
+    "message": "Automatically · Chrome / NLLB"
+  },
+  "m_484d6e2d1062": {
+    "message": "Automatic · installed voice"
+  },
+  "m_6ed70be3864b": {
+    "message": "Automatic · installed local or system voice"
+  },
+  "m_7b7232d8d17b": {
+    "message": "Automatically — Chrome or installed NLLB"
+  },
+  "m_2f89a6021558": {
+    "message": "Automatically — best installed voices"
+  },
+  "m_864fb703feac": {
+    "message": "Automatic selection"
+  },
+  "m_fe052be72c19": {
+    "message": "No accounts, API keys or tokens. Piper, MMS, NLLB and Chrome translation run locally after model installation. Online system voices may use the internet. Translation and speech support different languages; availability is shown for the selected language."
+  },
+  "m_9135f598c43e": {
+    "message": "No accounts, keys or tokens"
+  },
+  "m_a7a9afc1fe0e": {
+    "message": "More languages."
+  },
+  "m_7339c829d1ac": {
+    "message": "Automatic mode tries another installed voice if the selected one is unavailable."
+  },
+  "m_a98038f3ad35": {
+    "message": "This PDF has no text layer. Scanned documents need OCR first."
+  },
+  "m_7066912dd34d": {
+    "message": "Voice variant"
+  },
+  "m_b32cbf053b90": {
+    "message": "Your PDF"
+  },
+  "m_3a79a6b97bca": {
+    "message": "Your language. Your voice."
+  },
+  "m_3ec1181e2bb3": {
+    "message": "Enter a short phrase in the selected language to test the voice."
+  },
+  "m_257dd4223f4f": {
+    "message": "Choose a PDF to read"
+  },
+  "m_4f1d4d36b5b8": {
+    "message": "Choose a PDF smaller than 150 MB."
+  },
+  "m_b3b7e9d15054": {
+    "message": "Choose a PDF file."
+  },
+  "m_16081ab269b7": {
+    "message": "Choose a paragraph with text. Escape cancels."
+  },
+  "m_e8a373493579": {
+    "message": "Choose a voice"
+  },
+  "m_36062c3c1d2e": {
+    "message": "Choose a voice for the current language."
+  },
+  "m_a7516f0b9741": {
+    "message": "Choose a supported language pair."
+  },
+  "m_cc57f2d27351": {
+    "message": "Choose a line to start reading"
+  },
+  "m_7f9b74e51f91": {
+    "message": "Choose what"
+  },
+  "m_da5b9a4ac5a8": {
+    "message": "Choose a file from your device"
+  },
+  "m_32c8a885ee31": {
+    "message": "Choose a language and start reading — translation is prepared automatically. The original stays in place and is highlighted."
+  },
+  "m_d17a32c79cf3": {
+    "message": "The selected voice is not installed yet"
+  },
+  "m_df4a8f5fd03b": {
+    "message": "Selected neural voice"
+  },
+  "m_ed6cb678b9dc": {
+    "message": "Choose automatically"
+  },
+  "m_7e8c0b330f2e": {
+    "message": "Choose a voice in settings →"
+  },
+  "m_24a0d703afd4": {
+    "message": "Voice"
+  },
+  "m_e7e44492e62f": {
+    "message": "Voice "
+  },
+  "m_8f6b214ce214": {
+    "message": "Voice selected. Settings saved."
+  },
+  "m_0bb04650e3d4": {
+    "message": "Reading voice"
+  },
+  "m_556444559703": {
+    "message": "The voice download is incomplete. Try installing again."
+  },
+  "m_c6dbd127ada0": {
+    "message": "The voice is playing. Settings saved."
+  },
+  "m_00e141d268aa": {
+    "message": "Speech was interrupted. Try installing a local neural voice."
+  },
+  "m_c99244006358": {
+    "message": "Voice installed"
+  },
+  "m_15d594925925": {
+    "message": "Voices available to install are at the top of the list"
+  },
+  "m_6afead2583b2": {
+    "message": "Voices and translation your way"
+  },
+  "m_12097df3b82b": {
+    "message": "Device voices are available immediately. Additional system voices are installed in your operating system settings; some need the internet."
+  },
+  "m_15e68d3b27fc": {
+    "message": "Preparing voice…"
+  },
+  "m_c128b52b44c7": {
+    "message": "Preparing natural voice…"
+  },
+  "m_a6e727818858": {
+    "message": "Preparing translation…"
+  },
+  "m_9cc26525c725": {
+    "message": "Preparing the sample…"
+  },
+  "m_bb6127918af9": {
+    "message": "Preparing text {p0}/{p1}"
+  },
+  "m_20aba83e6a98": {
+    "message": "Preparing text from the remaining pages. This may take a moment."
+  },
+  "m_216b47e59fb9": {
+    "message": "Preparing to read…"
+  },
+  "m_7e0130118baa": {
+    "message": "Neural voice engine"
+  },
+  "m_609c66ae5c1a": {
+    "message": "Translation engine"
+  },
+  "m_d579707be1ce": {
+    "message": "Available to install: Piper {p0}, MMS {p1}. System voices: {p2}. {p3}"
+  },
+  "m_bb6f0a1ff42c": {
+    "message": "Download size: {p0}. Runs locally after installation."
+  },
+  "m_f756123ee3ee": {
+    "message": "Local translation is not available for these languages yet. Choose another listening language."
+  },
+  "m_33e35f87113b": {
+    "message": "No neural model is available for this language yet. Check your device’s system voices or choose another language."
+  },
+  "m_fcf2381e06f6": {
+    "message": "No voice is currently available on this device for this language."
+  },
+  "m_90ca6654bc52": {
+    "message": "No voice is installed for this language. Open settings to install Piper or MMS, or choose another system voice or language."
+  },
+  "m_09029fad33a9": {
+    "message": "The selected engine has no model for this language pair. Try another engine or language."
+  },
+  "m_9ddf4977ed9d": {
+    "message": "The document stays on this device."
+  },
+  "m_eba8ff414818": {
+    "message": "Website access was not granted. You can still save the other settings."
+  },
+  "m_af2533f5498f": {
+    "message": "Available system voices: "
+  },
+  "m_89ffee6ce2d1": {
+    "message": "Downloading translation · {engine} · {progress}%"
+  },
+  "m_a7efdd348317": {
+    "message": "Downloading translation · {engine} · {progress}% · {size} MB"
+  },
+  "m_f5bd82ee18ed": {
+    "message": "Downloading translation · {p0} · {p1}%{p2}"
+  },
+  "m_722acb46f3e9": {
+    "message": "Downloading to your device"
+  },
+  "m_a9587464c999": {
+    "message": "Download cancelled. Installed models are kept; you can resume or remove the incomplete download."
+  },
+  "m_db491ef5033f": {
+    "message": "Downloading…"
+  },
+  "m_a7a4033657e8": {
+    "message": "Close"
+  },
+  "m_6fab372b04ad": {
+    "message": "This setting can only be changed in Reader."
+  },
+  "m_38f9a5f4cbc9": {
+    "message": "“Read” button next to selected text"
+  },
+  "m_44b5f27bc562": {
+    "message": "“Read” button next to the selection:"
+  },
+  "m_09436652cd24": {
+    "message": "A short phrase in the selected language"
+  },
+  "m_46961ddcc79d": {
+    "message": "Local engine stopped."
+  },
+  "m_8d640a8a835e": {
+    "message": "The local translator returned empty text."
+  },
+  "m_3f3afcbceff0": {
+    "message": "Best installed voice"
+  },
+  "m_40f1c9e17594": {
+    "message": "The model returned an empty translation. Try another engine."
+  },
+  "m_5f0e229001bc": {
+    "message": "The model is not installed yet. Use this button to install it."
+  },
+  "m_c8b65f98ec3c": {
+    "message": "The model download is incomplete. Try installing again."
+  },
+  "m_26653d988d62": {
+    "message": "Model and license"
+  },
+  "m_78b1933c280f": {
+    "message": "Model and license ↗"
+  },
+  "m_a9cc53739614": {
+    "message": "Model deleted. You can install another one; your reading position is saved."
+  },
+  "m_860bccd57ec2": {
+    "message": "Model installed. Ready to listen."
+  },
+  "m_a2f18f463e58": {
+    "message": "Remove a voice or NLLB and install another model. If the model is in use, reading pauses at the current position."
+  },
+  "m_7e1cf42d09d6": {
+    "message": "My models"
+  },
+  "m_8e659811b876": {
+    "message": "In your language."
+  },
+  "m_c52892896143": {
+    "message": "Translate and read aloud in"
+  },
+  "m_7c68889f13eb": {
+    "message": "Paused"
+  },
+  "m_23c95a54b102": {
+    "message": "No reading session is active in this tab."
+  },
+  "m_4c48067bfa08": {
+    "message": "Click the paragraph to start reading. Escape cancels."
+  },
+  "m_30b35c364ed9": {
+    "message": "Click a PDF line to start reading"
+  },
+  "m_ff2241e6b43c": {
+    "message": "Click a PDF line to start reading and continue to the following pages. Red marks the current line; green marks what has been read."
+  },
+  "m_1caeeeb6b157": {
+    "message": "Click a line to read from here"
+  },
+  "m_985b5e0f2ccf": {
+    "message": "Settings"
+  },
+  "m_856c9542f0c7": {
+    "message": "Voice settings"
+  },
+  "m_4b0980d90355": {
+    "message": "Voice settings →"
+  },
+  "m_b606f3bf01ac": {
+    "message": "Translation settings →"
+  },
+  "m_a20e867d6e00": {
+    "message": "Start reading"
+  },
+  "m_caefb66cee30": {
+    "message": "Read from here"
+  },
+  "m_ac3427a9398f": {
+    "message": "Start at the selection and keep reading onward."
+  },
+  "m_d6aeffc19db6": {
+    "message": "No text found. Choose a paragraph or open a PDF with a text layer."
+  },
+  "m_cf012bce5ad8": {
+    "message": "Local speech engine files were not found."
+  },
+  "m_422e01f726a9": {
+    "message": "Audio could not be played. Click “Resume”."
+  },
+  "m_a102af4f8fb2": {
+    "message": "The local model could not run."
+  },
+  "m_889ab68f5e7b": {
+    "message": "Voice settings could not be downloaded. Check your internet connection."
+  },
+  "m_ecfc3938dd09": {
+    "message": "Translation could not be downloaded. Check your connection and click “Resume” to continue the download."
+  },
+  "m_4c8d5011457f": {
+    "message": "Audio could not start. Click “Resume”."
+  },
+  "m_b40377661cd8": {
+    "message": "The local model could not start. Choose another engine and try again."
+  },
+  "m_64cc92325472": {
+    "message": "The PDF could not be opened."
+  },
+  "m_ff3cad1d931c": {
+    "message": "Text could not be prepared for this voice."
+  },
+  "m_56d210c6bc2c": {
+    "message": "The PDF page could not be displayed: "
+  },
+  "m_704f2bab00b3": {
+    "message": "Text could not be retrieved."
+  },
+  "m_5438ff77e650": {
+    "message": "The voice could not be downloaded. Try installing again."
+  },
+  "m_157fabbedde5": {
+    "message": "The model could not be downloaded. Check your connection and try again."
+  },
+  "m_521d71c7c35c": {
+    "message": "The file could not be saved."
+  },
+  "m_fcde972a22a6": {
+    "message": "The PDF could not be deleted: "
+  },
+  "m_bd55c9af6227": {
+    "message": "The file could not be deleted."
+  },
+  "m_d8131ea164f1": {
+    "message": "The voice could not be installed"
+  },
+  "m_5fc48f89d125": {
+    "message": "Not enough space for the model. Remove unused models from “My models” and try again."
+  },
+  "m_e69690d4e9c4": {
+    "message": "Not enough space for translation. Free up space on your device and click “Resume”."
+  },
+  "m_4b0a7286e0a2": {
+    "message": "This action is not available."
+  },
+  "m_88d0bf1d2e56": {
+    "message": "Incomplete download"
+  },
+  "m_1f0c319c9017": {
+    "message": "Unknown Reader command."
+  },
+  "m_79445741c080": {
+    "message": "Unknown local engine command."
+  },
+  "m_110ba054c61c": {
+    "message": "Unknown player command."
+  },
+  "m_2e9e918accd8": {
+    "message": "Unknown model."
+  },
+  "m_ef07639fd6e4": {
+    "message": "Unknown Piper voice."
+  },
+  "m_5f462575f94e": {
+    "message": "Unknown voice."
+  },
+  "m_0200b5ee714c": {
+    "message": "Unknown translation engine."
+  },
+  "m_22041e61781d": {
+    "message": "No neural models are installed yet."
+  },
+  "m_059779cf210c": {
+    "message": "Invalid voice model."
+  },
+  "m_ffc63c2e857a": {
+    "message": "Several engines."
+  },
+  "m_56f18b2b8c41": {
+    "message": "Page number"
+  },
+  "m_2ad7c79dab38": {
+    "message": "Setup needed"
+  },
+  "m_163a016f3df7": {
+    "message": "Refresh list"
+  },
+  "m_d5ad3f7d781c": {
+    "message": "Install translation for this language pair once in Reader settings."
+  },
+  "m_2a5a360bba66": {
+    "message": "Speech"
+  },
+  "m_372da9a46a5e": {
+    "message": "Voice details and license ↗"
+  },
+  "m_ef8f09e7240d": {
+    "message": "Detect automatically"
+  },
+  "m_3d7ec132c800": {
+    "message": "Keep the original in view"
+  },
+  "m_59ee7c278e1c": {
+    "message": "The original stays highlighted, even when listening in another language"
+  },
+  "m_3396400da0c4": {
+    "message": "Stop"
+  },
+  "m_6274094c360e": {
+    "message": "Stop reading"
+  },
+  "m_ca5c329ae4b7": {
+    "message": "Open a PDF"
+  },
+  "m_fe439768faf4": {
+    "message": "Open Reader again."
+  },
+  "m_2f0392b952d0": {
+    "message": "Open another document to continue reading."
+  },
+  "m_98c76d36bab7": {
+    "message": "Open a page to read."
+  },
+  "m_9454df6e6704": {
+    "message": "Opening PDF…"
+  },
+  "m_78c3b899ebec": {
+    "message": "Opening document…"
+  },
+  "m_7c8ef82d31bc": {
+    "message": "Open settings"
+  },
+  "m_f81be4cda3a2": {
+    "message": "Open PDF link"
+  },
+  "m_d60ea58ec4dd": {
+    "message": "Cancel download"
+  },
+  "m_4ba8a8d87b3e": {
+    "message": "Cancelling…"
+  },
+  "m_ae8e6733b7a8": {
+    "message": "Chrome manages its translation packs; your operating system manages system voices."
+  },
+  "m_65530fd463ea": {
+    "message": "Pause"
+  },
+  "m_03c5275a56c1": {
+    "message": "Paused · "
+  },
+  "m_551db15748c6": {
+    "message": "Pause or resume"
+  },
+  "m_c581c83538fb": {
+    "message": "Translation"
+  },
+  "m_8dd5c2287c93": {
+    "message": "Chrome translation was interrupted."
+  },
+  "m_2c74fa1cb6b6": {
+    "message": "NLLB-200 translation is available."
+  },
+  "m_216a7e1ca538": {
+    "message": "Translator selected. Settings saved."
+  },
+  "m_9edc58e140ee": {
+    "message": "Translation is ready on this device."
+  },
+  "m_8f91bdc74685": {
+    "message": "Translation unavailable"
+  },
+  "m_b481185c2c26": {
+    "message": "Translation is prepared automatically when reading starts."
+  },
+  "m_76b0acfb045a": {
+    "message": "Translating on your device…"
+  },
+  "m_67bde9bd3562": {
+    "message": "Translating on device…"
+  },
+  "m_f671eddd3624": {
+    "message": "Translating…"
+  },
+  "m_bcd9cc74471b": {
+    "message": "Translator"
+  },
+  "m_1e7aae105708": {
+    "message": "Prepare translation from"
+  },
+  "m_e261fc0388e8": {
+    "message": "Preparing…"
+  },
+  "m_7d30ea152eb8": {
+    "message": "After the sample, your previous reading remains paused at the same position."
+  },
+  "m_7dd0b83e6fa7": {
+    "message": "Previous page"
+  },
+  "m_61863073d802": {
+    "message": "Previous section"
+  },
+  "m_e56db604ca9c": {
+    "message": "Reader prepares the required model when reading starts. Here you can choose another translator or download a model in advance. The original stays unchanged."
+  },
+  "m_9e402cdb0aa5": {
+    "message": "Sample finished. The selected voice is ready."
+  },
+  "m_407c8578359a": {
+    "message": "Voice sample paused."
+  },
+  "m_7023ee96a657": {
+    "message": "Voice preview"
+  },
+  "m_0eeca8957ccb": {
+    "message": "Check the translation languages or try reading again."
+  },
+  "m_1a037971dd3f": {
+    "message": "Check Chrome translation for this language pair."
+  },
+  "m_9275ddfddfb0": {
+    "message": "Reading progress"
+  },
+  "m_a42aee58d60a": {
+    "message": "Resume"
+  },
+  "m_0f20d47ee6ae": {
+    "message": "Resume reading"
+  },
+  "m_1619e2c39e24": {
+    "message": "Read"
+  },
+  "m_3eb99c3ef061": {
+    "message": "Speech mode"
+  },
+  "m_7be01ab8558c": {
+    "message": "Speech engine not found. Rebuild the extension."
+  },
+  "m_6da140fdd4be": {
+    "message": "Russian"
+  },
+  "m_affa90c082f9": {
+    "message": "Website or PDF."
+  },
+  "m_f7bb6634cf17": {
+    "message": "Now playing"
+  },
+  "m_9b2f38ba7d99": {
+    "message": "System voices"
+  },
+  "m_c878fa08926b": {
+    "message": "System voice"
+  },
+  "m_21ea528ea889": {
+    "message": "System voice · natural voice already installed"
+  },
+  "m_a87e7c46e7de": {
+    "message": "System voice · natural voice installed"
+  },
+  "m_6a9c4df7eeee": {
+    "message": "System voice · can be improved"
+  },
+  "m_b061c0ba1455": {
+    "message": "System voice · a natural voice can be installed"
+  },
+  "m_84a6b3e50630": {
+    "message": "Device system voice"
+  },
+  "m_70e98e32147c": {
+    "message": "Speed"
+  },
+  "m_75072f638ed5": {
+    "message": "Next page"
+  },
+  "m_0caaa208e852": {
+    "message": "Next section"
+  },
+  "m_ac1518968f15": {
+    "message": "Listen"
+  },
+  "m_d3090364e06d": {
+    "message": "See model card"
+  },
+  "m_ebaec5f90fcb": {
+    "message": "Select text on the page first or paste it below."
+  },
+  "m_183046ef4b45": {
+    "message": "Download the selected voice using “Install a natural voice” first."
+  },
+  "m_0316f4df8119": {
+    "message": "Choose where to start reading first."
+  },
+  "m_df0b083b9636": {
+    "message": "Install the selected model in Reader settings first."
+  },
+  "m_d4b798b6b178": {
+    "message": "Install the model in Reader settings first."
+  },
+  "m_d3257f0c9ba3": {
+    "message": "Save settings"
+  },
+  "m_41006963c76f": {
+    "message": "Page"
+  },
+  "m_964373ea11c1": {
+    "message": "Text exceeds 500,000 characters. Choose a smaller section."
+  },
+  "m_2e1d65ae33d2": {
+    "message": "Sample text"
+  },
+  "m_8dc4c3c6f375": {
+    "message": "Finished reading"
+  },
+  "m_be99b1361201": {
+    "message": "Delete"
+  },
+  "m_1c6789d896d4": {
+    "message": "Delete "
+  },
+  "m_4edbf1e05fdf": {
+    "message": "Delete PDF"
+  },
+  "m_bfac1c296627": {
+    "message": "Models can only be deleted in Reader settings."
+  },
+  "m_57b223a4eed2": {
+    "message": "Set the source language in Reader settings: automatic detection was not reliable."
+  },
+  "m_3c9a8979de9d": {
+    "message": "Specify whether the selection button is enabled."
+  },
+  "m_c82b18678130": {
+    "message": "Installing voice: "
+  },
+  "m_07ba28061a3e": {
+    "message": "Install several voices and switch translators. Your reading position and completed highlights are kept."
+  },
+  "m_478774c53afb": {
+    "message": "Install NLLB-200 in translation settings."
+  },
+  "m_a19194eabe81": {
+    "message": "Install "
+  },
+  "m_339247b233f7": {
+    "message": "Install selected voice"
+  },
+  "m_b914abbecc33": {
+    "message": "Install another voice"
+  },
+  "m_c7196a3d3e04": {
+    "message": "Install and set up translation"
+  },
+  "m_06e41ff32295": {
+    "message": "Installing "
+  },
+  "m_7d830e3d8134": {
+    "message": "Installed · "
+  },
+  "m_0b29a3640f4c": {
+    "message": "Installed"
+  },
+  "m_c0c943435872": {
+    "message": "Installed on this device"
+  },
+  "m_b904ef15e3c8": {
+    "message": "The file was removed from Reader storage"
+  },
+  "m_0cee89447a12": {
+    "message": "Reading onward"
+  },
+  "extensionDescription": {
+    "message": "Read websites and PDFs in your language. Local translation, original-text highlighting and downloadable neural voices. No API keys."
+  },
+  "m_63d5206829a2": {
+    "message": "Read and understand"
+  },
+  "m_691b63369959": {
+    "message": "Read in"
+  },
+  "readShortcut": {
+    "message": "Read from the selection onward"
+  },
+  "m_620bd0aa3211": {
+    "message": "Reading interrupted"
+  },
+  "m_ee657f14e068": {
+    "message": "This model needs a different speech engine. Choose MMS, another Piper voice, or a system voice."
+  },
+  "m_bf6be42d108d": {
+    "message": "This language is not supported yet."
+  },
+  "m_5bd57038dbad": {
+    "message": "Language"
+  },
+  "m_9089a73112cc": {
+    "message": "Interface language"
+  },
+  "m_9f98549f2162": {
+    "message": "Listening language"
+  },
+  "m_179e40f749dd": {
+    "message": "Source language"
+  },
+  "m_6c78ebb77326": {
+    "message": "Language, voice and translator settings saved."
+  },
+  "m_19e4bb1a50f2": {
+    "message": "Languages"
+  },
+  "m_af597171e85f": {
+    "message": "The languages match — no translation needed."
+  },
+  "m_a861092dcf47": {
+    "message": "on"
+  },
+  "m_36735a542b8b": {
+    "message": "off"
+  },
+  "m_63a1ab3785cc": {
+    "message": "high quality"
+  },
+  "m_535100d73846": {
+    "message": "compact"
+  },
+  "m_25bc8a568284": {
+    "message": "lightweight"
+  },
+  "m_8d856c6854a3": {
+    "message": "in your language."
+  },
+  "m_714da2192781": {
+    "message": "translation"
+  },
+  "m_e183d0132816": {
+    "message": "Chrome translation"
+  },
+  "m_55e4a0b75667": {
+    "message": "read"
+  },
+  "m_6b0b95af97b6": {
+    "message": "from this device"
+  },
+  "m_5a4f343d67ed": {
+    "message": "standard"
+  },
+  "m_4b458cd60466": {
+    "message": "works for you."
+  },
+  "m_9568efa27561": {
+    "message": "↑ Another PDF"
+  },
+  "m_e4d9fbb863ea": {
+    "message": "↑ Upload PDF"
+  },
+  "m_1a28a8c5f52a": {
+    "message": "↓ Install"
+  },
+  "m_166e625edc57": {
+    "message": "↓ Install NLLB-200 · {p0}"
+  },
+  "m_159f6c135a67": {
+    "message": "↓ Install {p0} · {p1}"
+  },
+  "m_b14130869a86": {
+    "message": "↓ Install · "
+  },
+  "m_8dd757776943": {
+    "message": "↓ Install and set up a voice"
+  },
+  "m_bc43f3e5cf34": {
+    "message": "↓ Install and set up Chrome translation"
+  },
+  "m_99b6ba8797ad": {
+    "message": "⌖ Start from selected place"
+  },
+  "m_66c939121bd0": {
+    "message": "▶ Listen to the selected voice"
+  },
+  "m_567f7a00d1ff": {
+    "message": "▶ Read"
+  },
+  "m_0cc4fdbd847b": {
+    "message": "✓ Natural voice installed"
+  },
+  "m_0a4eb595b051": {
+    "message": "✓ Use this voice"
+  },
+  "m_5f5eb55df119": {
+    "message": "✓ Use this translator"
+  },
+  "m_b965372b6056": {
+    "message": "✓ Installed on this device"
+  },
+  "language_din": {
+    "message": "Southwestern Dinka"
+  },
+  "language_dyu": {
+    "message": "Dyula"
+  },
+  "language_kg": {
+    "message": "Kongo"
+  },
+  "language_crh": {
+    "message": "Crimean Tatar"
+  },
+  "language_luo": {
+    "message": "Luo (Kenya and Tanzania)"
+  },
+  "language_quy": {
+    "message": "Ayacucho Quechua"
+  },
+  "language_bjn": {
+    "message": "Banjar"
+  },
+  "language_hne": {
+    "message": "Chhattisgarhi"
+  },
+  "language_cjk": {
+    "message": "Chokwe"
+  },
+  "language_arz": {
+    "message": "Egyptian Arabic"
+  },
+  "language_kbp": {
+    "message": "Kabiyè"
+  },
+  "language_ltg": {
+    "message": "Latgalian"
+  },
+  "language_acm": {
+    "message": "Mesopotamian Arabic"
+  },
+  "language_ary": {
+    "message": "Moroccan Arabic"
+  },
+  "language_fuv": {
+    "message": "Nigerian Fulfulde"
+  },
+  "language_apc": {
+    "message": "North Levantine Arabic"
+  },
+  "language_azb": {
+    "message": "South Azerbaijani"
+  },
+  "language_ajp": {
+    "message": "South Levantine Arabic"
+  },
+  "language_pbt": {
+    "message": "Southern Pashto"
+  },
+  "language_acq": {
+    "message": "Ta’izzi-Adeni Arabic"
+  },
+  "language_taq": {
+    "message": "Tamasheq"
+  },
+  "language_aeb": {
+    "message": "Tunisian Arabic"
+  },
+  "language_twi": {
+    "message": "Twi"
+  },
+  "script_Latn": {
+    "message": "Latin script"
+  },
+  "script_Arab": {
+    "message": "Arabic script"
+  },
+  "script_Tfng": {
+    "message": "Tifinagh script"
+  },
+  "script_Deva": {
+    "message": "Devanagari script"
+  },
+  "script_Cyrl": {
+    "message": "Cyrillic script"
+  },
+  "script_Hans": {
+    "message": "Simplified"
+  },
+  "script_Hant": {
+    "message": "Traditional"
+  },
+  "errorGeneric": {
+    "message": "This action could not be completed. Try again."
+  },
+  "errorNetwork": {
+    "message": "Check your internet connection and try again."
+  },
+  "errorStorage": {
+    "message": "Your device is out of space. Free up space and try again."
+  },
+  "errorPermission": {
+    "message": "Chrome did not allow this action. Check the extension’s access."
+  },
+  "errorPdfPassword": {
+    "message": "This PDF is password-protected. Open an unencrypted copy."
+  },
+  "errorPdfFormat": {
+    "message": "The PDF is damaged or uses an unsupported format."
+  },
+  "offscreenReason": {
+    "message": "Synthesize speech on the device and play it without keeping the extension popup open."
+  },
+  "selectionSwitchHelp": {
+    "message": "Turn on this switch to show a “Read” button next to selected text on websites."
+  },
+  "selectionSwitchLabel": {
+    "message": "Show a “Read” button next to selected text"
+  }
+}
