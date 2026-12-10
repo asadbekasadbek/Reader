@@ -3,7 +3,7 @@
   "name": "Reader — Natural Voice",
   "short_name": "Reader",
   "description": "__MSG_extensionDescription__",
-  "version": "3.2.7",
+  "version": "3.2.8",
   "minimum_chrome_version": "138",
   "permissions": [
     "activeTab",

@@ -23,7 +23,7 @@
   const outline = document.createElement('div'); outline.id = 'outline';
   shadow.append(float, notice, outline);
   document.documentElement.append(host);
-  let savedSelection = '', picking = false, hovered, noticeTimer, savedRange, uid = 0, noticeSource='';
+  let savedSelection = '', picking = false, noticeTimer, savedRange, uid = 0, noticeSource='';
   const documentKey='web-'+(crypto.randomUUID?.()??Date.now().toString(36)+'-'+Math.random().toString(36).slice(2));
   const readIds=new Set();
   const elements = new Map();
@@ -99,7 +99,11 @@
   const translationField=document.createElement('label');translationField.className='reader-translation';
   const translationCaption=document.createElement('span');translationCaption.textContent=t("Перевод");
   const translationSelect=document.createElement('select');translationSelect.setAttribute('aria-label',t("Движок перевода"));translationSelect.append(new Option(t("Авто"),'auto'),new Option('Chrome','chrome'),new Option('NLLB-200','nllb'));translationField.append(translationCaption,translationSelect);
-  miniHeader.append(miniBrand,translationField,miniText);
+  const startHere = document.createElement('button');
+  startHere.id = 'reader-start-here';
+  startHere.type = 'button';
+  startHere.textContent = t('⌖ Начать с выбранного места');
+  miniHeader.append(miniBrand,translationField,startHere,miniText);
   const miniControls=document.createElement('div');miniControls.className='reader-controls';
   const languageField=document.createElement('label');languageField.className='reader-field';
   const languageCaption=document.createElement('span');languageCaption.className='reader-field-caption';languageCaption.textContent=t("Язык");
@@ -125,9 +129,9 @@
     #reader-player,#reader-player *{box-sizing:border-box}
     #reader-player{position:fixed;bottom:20px;left:50vw;transform:translateX(-50%);width:min(660px,calc(100vw - 32px));max-width:94vw;display:none;gap:14px;padding:16px 18px 18px;background:linear-gradient(135deg,#28553f,#193f2f);color:#fffdf6;border:1px solid #ffffff20;border-radius:20px;box-shadow:0 12px 40px #142e2838;font:13px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;text-align:left;color-scheme:light}
     #reader-player [hidden]{display:none!important}
-    .reader-header{display:flex;align-items:center;justify-content:space-between;gap:16px;min-width:0}
-    .reader-brand{font-size:13px;font-weight:700;letter-spacing:.02em;color:#f6f0de}
-    #reader-status{display:flex;align-items:center;gap:7px;min-width:0;max-width:75%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#d0dfd3;font-size:11px}
+    .reader-header{display:grid;grid-template-areas:'brand translation start status';grid-template-columns:auto auto auto minmax(0,1fr);align-items:center;gap:14px;min-width:0}
+    .reader-brand{grid-area:brand;font-size:13px;font-weight:700;letter-spacing:.02em;color:#f6f0de}
+    #reader-status{grid-area:status;justify-self:end;display:flex;align-items:center;gap:7px;min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#d0dfd3;font-size:11px}
     #reader-status:before{content:'';width:6px;height:6px;flex:none;background:#a7c59a;border-radius:50%}
     .reader-controls{display:grid;grid-template-columns:minmax(120px,.85fr) minmax(200px,1.5fr) 44px 44px;align-items:end;gap:10px;min-width:0}
     .reader-field{position:relative;display:flex;flex-direction:column;gap:7px;min-width:0;margin:0}
@@ -145,7 +149,14 @@
     #reader-install-status{display:none;padding-top:11px;border-top:1px solid #ffffff1a;color:#ecdbb3;font-size:11px;line-height:1.5}
     @media(max-width:600px){#reader-player{bottom:12px;padding:13px 14px 14px;border-radius:17px;gap:12px}.reader-controls{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr) 40px 40px;gap:8px}#reader-player button{width:40px;height:44px}#reader-player select{font-size:13px;padding-left:10px}.reader-voice-hint{font-size:9px}}
     @media(max-width:450px){.reader-controls{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) 38px 38px;gap:7px}#reader-player button{width:38px}.reader-field-caption{font-size:10px}.reader-voice-hint{display:none}#reader-player select{padding-right:25px;font-size:12px}.reader-field:after{right:11px}}
-    .reader-header{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:14px}#reader-status{justify-self:end;max-width:100%}.reader-translation{display:flex;align-items:center;gap:7px;font-size:10px;color:#c6d7c9}#reader-player .reader-header select{appearance:auto;width:105px;height:26px;padding:0 5px;border-radius:7px;font-size:11px}#notice [hidden]{display:none!important}@media(max-width:450px){.reader-translation>span{display:none}.reader-header{gap:10px}#reader-player .reader-header select{width:92px}}
+    .reader-translation{grid-area:translation;display:flex;align-items:center;gap:7px;font-size:10px;color:#c6d7c9}
+    #reader-player .reader-header select{appearance:auto;width:105px;height:26px;padding:0 5px;border-radius:7px;font-size:11px}
+    #reader-player #reader-start-here{grid-area:start;justify-self:start;width:auto;max-width:100%;height:auto;min-height:30px;padding:4px 9px;border-color:#ffffff30;border-radius:7px;font-family:inherit;font-size:11px;line-height:1.3;overflow-wrap:anywhere}
+    #notice.reader-picking{top:20px;bottom:auto;width:max-content;box-sizing:border-box;pointer-events:none}
+    #notice.reader-picking button{pointer-events:auto}
+    #notice [hidden]{display:none!important}
+    @media(max-width:540px){.reader-header{grid-template-areas:'brand status' 'translation start';grid-template-columns:auto minmax(0,1fr);gap:8px 10px}}
+    @media(max-width:450px){.reader-translation>span{display:none}#reader-player .reader-header select{width:92px}}
   `;
   const sheet = new CSSStyleSheet(); sheet.replaceSync(style.textContent); shadow.adoptedStyleSheets = [sheet];
   function localizeContent(){
@@ -154,6 +165,7 @@
     setupAction.textContent=t('Открыть настройки');close.setAttribute('aria-label',t('Закрыть'));
     translationCaption.textContent=t('Перевод');translationSelect.setAttribute('aria-label',t('Движок перевода'));
     if(translationSelect.options[0])translationSelect.options[0].textContent=t('Авто');
+    startHere.textContent=t('⌖ Начать с выбранного места');
     languageCaption.textContent=t('Язык');languageSelect.setAttribute('aria-label',t('Язык озвучки'));
     voiceLabel.textContent=t('Голос');voiceSelect.setAttribute('aria-label',t('Голос для чтения'));voiceHint.title=t('Голоса для установки находятся в начале списка');
     stop.setAttribute('aria-label',t('Остановить чтение'));stop.title=t('Остановить чтение');
@@ -200,7 +212,7 @@
     repaint();
     if (player.status === 'idle') { mini.style.display='none'; lastId=undefined; return; }
     const active = elements.get(player.currentId);
-    if (active && lastId !== player.currentId) {
+    if (!picking && active && lastId !== player.currentId) {
       const rect=active.getBoundingClientRect(); if(rect.top<60||rect.bottom>innerHeight-110) active.scrollIntoView({behavior:'smooth',block:'center'});
     }
     lastId = player.currentId;
@@ -219,6 +231,9 @@
     installing=record.status==='downloading';renderChoices();
     installStatus.style.display='block';
     installStatus.textContent=installing?t("Устанавливаем голос: ")+record.progress+'%':record.status==='complete'?t("✓ Естественный голос установлен"):errorText(record.error||t("Не удалось установить голос"));
+  }
+  function selectedText() {
+    return window.getSelection()?.toString().trim() || savedSelection;
   }
   function selectedSegments() {
     const selection=window.getSelection();
@@ -239,34 +254,48 @@
     event.preventDefault();event.stopImmediatePropagation();void read(segments(items.slice(start)));
   },true);
   function stopPick() {
-    picking = false; hovered = undefined; outline.style.display = 'none'; notice.style.display = 'none';
+    picking = false; outline.style.display = 'none'; notice.style.display = 'none';
+    notice.classList.remove('reader-picking');
     document.removeEventListener('pointermove', move, true);
     document.removeEventListener('click', pick, true);
     document.removeEventListener('keydown', escape, true);
   }
+  function pickTarget(target) {
+    const pdf = target.closest?.('.pdf-text-layer button');
+    const block = target.closest?.(BLOCKS);
+    return pdf ?? (visible(block) ? block : null);
+  }
   function move(event) {
-    if (event.composedPath().includes(host)) return;
-    const pdf = event.target.closest?.('.pdf-text-layer button');
-    hovered = pdf ?? event.target.closest?.(BLOCKS);
-    if (!hovered || (!pdf && !visible(hovered))) { outline.style.display = 'none'; return; }
-    const r = hovered.getBoundingClientRect();
+    const block = event.composedPath().includes(host) ? null : pickTarget(event.target);
+    if (!block) { outline.style.display = 'none'; return; }
+    const r = block.getBoundingClientRect();
     Object.assign(outline.style, { display: 'block', left: `${r.left - 4}px`, top: `${r.top - 4}px`, width: `${r.width + 8}px`, height: `${r.height + 8}px` });
   }
   function pick(event) {
-    if (!event.isTrusted || event.composedPath().includes(host) || !hovered) return;
+    if (!event.isTrusted || event.composedPath().includes(host)) return;
+    const block = pickTarget(event.target);
+    if (!block) return;
     event.preventDefault(); event.stopImmediatePropagation();
-    const items = extract(hovered);
-    const start = items.findIndex(item => item.el === hovered || hovered.contains(item.el));
+    const items = extract(block);
+    const start = items.findIndex(item => item.el === block || block.contains(item.el));
     if (start < 0) { toast(t("Выберите абзац с текстом. Escape — отмена."), true); return; }
     stopPick(); void read(segments(items.slice(start)));
   }
   function escape(event) { if (event.key === 'Escape') { event.preventDefault(); stopPick(); } }
   function startPick() {
     stopPick(); picking = true; float.style.display = 'none';
+    notice.classList.add('reader-picking');
     toast(t("Нажмите на абзац, с которого начать чтение. Escape — отмена."), true);
     document.addEventListener('pointermove', move, true); document.addEventListener('click', pick, true); document.addEventListener('keydown', escape, true);
   }
   close.addEventListener('click', stopPick);
+  startHere.addEventListener('mousedown', event => event.preventDefault());
+  startHere.addEventListener('click', event => {
+    if (!event.isTrusted) return;
+    if (!selectedText()) { startPick(); return; }
+    stopPick();
+    void read(selectedSegments());
+  });
   float.addEventListener('pointerdown', event => event.preventDefault());
   float.addEventListener('click', event => { if (!event.isTrusted) return; float.style.display = 'none'; void read(selectedSegments()); });
   function selectionChanged() {
@@ -292,7 +321,7 @@
         case 'config': applyConfig(message.config);break;
         case 'extract': {
           if (message.mode === 'pick') { startPick(); respond({ ok: true }); return; }
-          const selected = window.getSelection()?.toString().trim() || savedSelection;
+          const selected = selectedText();
           if (message.mode === 'inspect') { respond({ selected: Boolean(selected), characters: selected.length }); return; }
           if (message.mode === 'selection' && !selected) throw new Error(t("Сначала выделите текст на странице или вставьте его ниже."));
           selectionChanged();const items=message.mode==='selection'?selectedSegments():segments(extract());consumeSelection();respond({segments:items,languageHint:document.documentElement.lang,sourceId:documentKey});return;

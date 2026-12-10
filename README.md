@@ -15,7 +15,7 @@
 
 **Websites and PDFs in your language.**
 
-A Chrome extension with two main actions, local translation, and downloadable neural voices. No accounts, API keys, or tokens are required. Current version: **3.2.7**.
+A Chrome extension with two main actions, local translation, and downloadable neural voices. No accounts, API keys, or tokens are required. Current version is **3.2.8**.
 
 [**Download Reader.zip**](https://github.com/asadbekasadbek/Reader/releases/latest/download/Reader.zip) · [All releases](https://github.com/asadbekasadbek/Reader/releases) · [Report a bug](https://github.com/asadbekasadbek/Reader/issues/new)
 
@@ -57,7 +57,7 @@ Version 3.2.7 indexes the current PDF page's text rows; unchanged reading progre
 
 ### Websites and PDFs
 
-**⌖ Start from the selected place.** If text is selected, reading starts at the selection and continues through the article. Otherwise, choose a paragraph. Press `Escape` to cancel picking a starting point. The context menu and `Alt+Shift+R` shortcut (`Option+Shift+R` on macOS) are also available.
+**⌖ Start from the selected place.** This button appears in the Reader popup and, since version 3.2.8, in the player at the bottom of the website. If text is selected, reading starts at the selection and continues through the article. Otherwise, choose a paragraph. Press `Escape` to cancel picking a starting point. The context menu and `Alt+Shift+R` shortcut (`Option+Shift+R` on macOS) are also available.
 
 **↑ Upload PDF.** The document opens immediately in a separate Chrome tab. Click a line to start reading there and continue through the document, automatically moving between pages. PDFs are stored locally; **Delete PDF** in the header removes the document and immediately clears the display.
 
@@ -125,7 +125,7 @@ Sources: [Chrome Translator API](https://developer.chrome.com/docs/ai/translator
 
 **Сайты и PDF на вашем языке.**
 
-Расширение Chrome с двумя главными кнопками, локальным переводом и скачиваемыми нейронными голосами. Аккаунты, API-ключи и токены не нужны. Текущая версия — **3.2.7**.
+Расширение Chrome с двумя главными кнопками, локальным переводом и скачиваемыми нейронными голосами. Аккаунты, API-ключи и токены не нужны. Текущая версия — **3.2.8**.
 
 [**Скачать Reader.zip**](https://github.com/asadbekasadbek/Reader/releases/latest/download/Reader.zip) · [Все версии](https://github.com/asadbekasadbek/Reader/releases) · [Сообщить об ошибке](https://github.com/asadbekasadbek/Reader/issues/new)
 
@@ -167,7 +167,7 @@ Chrome 138+ на компьютере. Расширение ещё не опуб
 
 ### Сайт и PDF
 
-**⌖ Начать с выбранного места.** Если текст выделен, чтение начинается с выделения и продолжается дальше по статье. Иначе укажите абзац. `Escape` отменяет выбор. Доступны контекстное меню и `Alt+Shift+R` (`Option+Shift+R` на macOS).
+**⌖ Начать с выбранного места.** Кнопка доступна в меню Reader и, с версии 3.2.8, в нижней панели на сайте. Если текст выделен, чтение начинается с выделения и продолжается дальше по статье. Иначе укажите абзац. `Escape` отменяет выбор. Доступны контекстное меню и `Alt+Shift+R` (`Option+Shift+R` на macOS).
 
 **↑ Загрузить PDF.** Документ сразу открывается в отдельной вкладке Chrome. Нажмите на строку: Reader прочитает её и продолжит по документу, автоматически переходя между страницами. PDF хранится локально; кнопка «Удалить PDF» в шапке удаляет документ и сразу очищает экран.
 
