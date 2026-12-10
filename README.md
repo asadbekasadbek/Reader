@@ -15,7 +15,7 @@
 
 **Websites and PDFs in your language.**
 
-A Chrome extension with two main actions, local translation, and downloadable neural voices. No accounts, API keys, or tokens are required. Current version is **3.2.8**.
+A Chrome extension with two main actions, local translation, and downloadable neural voices. No accounts, API keys, or tokens are required. Current version is **3.2.9**.
 
 [**Download Reader.zip**](https://github.com/asadbekasadbek/Reader/releases/latest/download/Reader.zip) · [All releases](https://github.com/asadbekasadbek/Reader/releases) · [Report a bug](https://github.com/asadbekasadbek/Reader/issues/new)
 
@@ -67,9 +67,9 @@ Language, voice, and translator controls are available in the website player, PD
 
 ### Install and change voices
 
-In settings, choose a language, then a voice engine and voice. The model size is shown before installation. You can keep several models, listen to a preview phrase, and remove or install other voices. After a preview, the previous document is restored on pause at the same position.
+In settings, choose a language, then a voice engine and voice. The catalogue shows an estimated download size. You can keep several models, listen to a preview phrase, and remove or install other voices. After a preview, the previous document is restored on pause at the same position.
 
-- **Piper** — a large voice catalogue with different sounds and quality levels. Models with multiple speakers offer a separate speaker selector.
+- **Piper** — a large voice catalogue with different sounds and quality levels. For a new installation, Reader fetches the model and matching configuration from the current revision on Hugging Face, then verifies the model's size and SHA-256 before saving it. Models with multiple speakers offer a separate speaker selector.
 - **MMS** — alternative local voices, including Russian and Uzbek. Most models are about 37 MB; the Uzbek model is about 109 MB. The Uzbek model was trained on Cyrillic text; Reader prepares Latin Uzbek text for synthesis. The original text and highlighting are preserved.
 - **System voices** — voices available on your device. Additional voices are installed through the operating system's settings. Online voices are marked in the list.
 - **Automatic** — Reader tries the selected installed neural voice, other installed models for that language, and then a local system voice. Automatic voice selection uses models that are already installed and does not include online system voices.
@@ -125,7 +125,7 @@ Sources: [Chrome Translator API](https://developer.chrome.com/docs/ai/translator
 
 **Сайты и PDF на вашем языке.**
 
-Расширение Chrome с двумя главными кнопками, локальным переводом и скачиваемыми нейронными голосами. Аккаунты, API-ключи и токены не нужны. Текущая версия — **3.2.8**.
+Расширение Chrome с двумя главными кнопками, локальным переводом и скачиваемыми нейронными голосами. Аккаунты, API-ключи и токены не нужны. Текущая версия — **3.2.9**.
 
 [**Скачать Reader.zip**](https://github.com/asadbekasadbek/Reader/releases/latest/download/Reader.zip) · [Все версии](https://github.com/asadbekasadbek/Reader/releases) · [Сообщить об ошибке](https://github.com/asadbekasadbek/Reader/issues/new)
 
@@ -177,9 +177,9 @@ Chrome 138+ на компьютере. Расширение ещё не опуб
 
 ### Установить и сменить голос
 
-В настройках выберите язык, затем движок и голос. Размер модели виден до установки. Можно держать несколько моделей, слушать пробную фразу, удалять и устанавливать другие. Проба возвращает прежний документ на паузу на том же месте.
+В настройках выберите язык, затем движок и голос. В каталоге указан примерный размер загрузки. Можно держать несколько моделей, слушать пробную фразу, удалять и устанавливать другие. Проба возвращает прежний документ на паузу на том же месте.
 
-- **Piper** — большой каталог голосов с разным звучанием и качеством. Для моделей с несколькими дикторами есть отдельный выбор варианта.
+- **Piper** — большой каталог голосов с разным звучанием и качеством. При новой установке Reader скачивает модель и её настройки из одной актуальной версии на Hugging Face, затем проверяет размер модели и SHA-256 перед сохранением. Для моделей с несколькими дикторами есть отдельный выбор варианта.
 - **MMS** — альтернативные локальные голоса, включая русский и узбекский. Большинство моделей около 37 МБ, узбекская — около 109 МБ. Узбекская модель обучена на кириллице; Reader подготавливает латинский узбекский текст для синтеза. Оригинал и подсветка сохраняются.
 - **Системные голоса** — доступные голоса устройства. Дополнительные устанавливаются через настройки ОС. Онлайн-варианты помечены в списке.
 - **Автоматически** — Reader пробует выбранный установленный нейронный голос, другие установленные модели этого языка, затем локальный системный голос. Автоматический выбор голоса использует уже установленные модели и не включает системные онлайн-голоса.

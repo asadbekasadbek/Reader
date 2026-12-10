@@ -51,7 +51,6 @@ export function completedIds(queue, completed) {
   queue.forEach((item,index)=>{if(item.id)status.set(item.id,(status.get(item.id)??true)&&done.has(index));});
   return [...status].filter(([,read])=>read).map(([id])=>id);
 }
-export const MODEL_BASE = 'https://huggingface.co/rhasspy/piper-voices/resolve/main/';
 export function modelPath(id) {
   const voice=Object.hasOwn(VOICE_CATALOG,id)?VOICE_CATALOG[id]:null;
   if(voice?.provider!=='piper')throw new Error(t("Неизвестный голос Piper."));

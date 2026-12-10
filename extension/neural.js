@@ -1,33 +1,68 @@
 import { t } from './i18n.js';
 import { createPiperPhonemize } from './vendor/phonemizer.js';
 import { stored, put, keys, remove } from './storage.js';
-import { MODEL_BASE, modelPath, VOICE_CATALOG } from './core.js';
-import { installedPacks, installPack, removePack } from './model-cache.js';
+import { modelPath, VOICE_CATALOG } from './core.js';
+import { installedPacks, installPack, removePack, modelUrl } from './model-cache.js';
 import { aiRequest } from './ai-client.js';
+
+const PIPER_REPO = 'rhasspy/piper-voices';
 
 export const installedVoices = async () => [...await keys('voices'),...(await installedPacks()).filter(id=>id.startsWith('mms-'))];
 export async function removeVoice(id){if(!Object.hasOwn(VOICE_CATALOG,id))throw new Error(t("Неизвестный голос."));if(VOICE_CATALOG[id].provider==='mms')await removePack(id);else await remove('voices',id);}
 export async function installVoice(id, progress = () => {}, signal) {
   if(VOICE_CATALOG[id]?.provider==='mms')return installPack(id,progress,signal);
-  if (await stored('voices', id)) { progress(100); return; }
   const path = modelPath(id);
-  const configResponse = await fetch(`${MODEL_BASE}${path}.json`, { signal });
+  const install = () => installPiperVoice(id, path, progress, signal);
+  if (globalThis.navigator?.locks) return navigator.locks.request(`reader-install-${id}`, { signal }, install);
+  return install();
+}
+async function piperModelMetadata(path, signal) {
+  const response = await fetch(`https://huggingface.co/api/models/${PIPER_REPO}/revision/main?blobs=true`, { cache: 'no-store', signal });
+  if (!response.ok) throw new Error(t("Не удалось скачать голос. Повторите установку."));
+  const metadata = await response.json();
+  const revision = metadata?.sha;
+  const files = metadata?.siblings;
+  const model = Array.isArray(files) ? files.find(file => file?.rfilename === path) : undefined;
+  const { size, sha256 } = model?.lfs ?? {};
+  if (typeof revision !== 'string' || !/^[0-9a-f]{40}$/i.test(revision) ||
+      !Number.isSafeInteger(size) || size <= 0 || typeof sha256 !== 'string' || !/^[0-9a-f]{64}$/i.test(sha256)) {
+    throw new Error(t("Не удалось скачать голос. Повторите установку."));
+  }
+  return { url: modelUrl({ repo: PIPER_REPO, revision }, { path }), size, sha256: sha256.toLowerCase() };
+}
+async function installPiperVoice(id, path, progress, signal) {
+  signal?.throwIfAborted();
+  if (await stored('voices', id)) { progress(100); return; }
+  const { url, size, sha256 } = await piperModelMetadata(path, signal);
+  const configResponse = await fetch(`${url}.json`, { signal });
   if (!configResponse.ok) throw new Error(t("Не удалось загрузить настройки голоса. Проверьте интернет."));
   const config = await configResponse.json();
-  if (!config.phoneme_id_map || !config.audio?.sample_rate) throw new Error(t("Некорректная модель голоса."));
+  if (!config?.phoneme_id_map || !config.audio?.sample_rate) throw new Error(t("Некорректная модель голоса."));
   if(!config.espeak?.voice||config.phoneme_type&&config.phoneme_type!=='espeak')throw new Error(t("Эта модель требует другого речевого движка. Выберите MMS, другой Piper или системный голос."));
-  const response = await fetch(`${MODEL_BASE}${path}`, { signal });
+  const response = await fetch(url, { signal });
   if (!response.ok || !response.body) throw new Error(t("Не удалось скачать голос. Повторите установку."));
-  const total = Number(response.headers.get('Content-Length')) || (id.endsWith('x_low') ? 21000000 : 64000000);
-  const reader = response.body.getReader(); const chunks = []; let length = 0;
+  const bytes = new Uint8Array(size);
+  const reader = response.body.getReader();
+  let length = 0;
   while (true) {
     const { value, done } = await reader.read();
     if (done) break;
-    chunks.push(value); length += value.length; progress(Math.min(99, Math.round(length / total * 100)));
+    if (value.byteLength > size - length) {
+      await reader.cancel().catch(() => {});
+      throw new Error(t("Голос загружен не полностью. Повторите установку."));
+    }
+    bytes.set(value, length);
+    length += value.byteLength;
+    progress(Math.min(99, Math.round(length / size * 100)));
   }
   signal?.throwIfAborted();
-  if (length !== VOICE_CATALOG[id].bytes) throw new Error(t("Голос загружен не полностью. Повторите установку."));
-  await put('voices', id, { model: new Blob(chunks), config }); progress(100);
+  if (length !== size) throw new Error(t("Голос загружен не полностью. Повторите установку."));
+  const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
+  const checksum = Array.from(hash, byte => byte.toString(16).padStart(2, '0')).join('');
+  signal?.throwIfAborted();
+  if (checksum !== sha256) throw new Error(t("Некорректная модель голоса."));
+  await put('voices', id, { model: new Blob([bytes]), config });
+  progress(100);
 }
 export function toWav(samples, sampleRate) {
   const buffer = new ArrayBuffer(44 + samples.length * 2); const view = new DataView(buffer);
